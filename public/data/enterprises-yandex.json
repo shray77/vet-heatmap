@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "sources": [
     "yandex"
   ],
-  "total": 481,
+  "total": 485,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -3353,6 +3353,18 @@
       "org_href": "https://yandex.ru/maps/org/ratimir/1024595587/"
     },
     {
+      "id": "yandex-1401140706",
+      "name": "Регион Халяль",
+      "type": "meat_plant",
+      "lat": 57.129954,
+      "lon": 65.550561,
+      "address": "Тюмень, Молодёжная ул., 80, стр. 4",
+      "city": "Тюмень",
+      "rubric": "6",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/optovo_roznichnaya_kompaniya_region_khalyal/1401140706/"
+    },
+    {
       "id": "yandex-171455807313",
       "name": "Рубикон",
       "type": "meat_plant",
@@ -3587,6 +3599,18 @@
       "rubric": "Производство продуктов питания",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/umkk/18838084280/"
+    },
+    {
+      "id": "yandex-216934837134",
+      "name": "Фермерский Мини-рынок Аббасова М. К.",
+      "type": "meat_plant",
+      "lat": 56.007901,
+      "lon": 92.94438,
+      "address": "Красноярск, просп. имени Газеты Красноярский Рабочий, 92Б/3",
+      "city": "Красноярск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/fermerskiy_mini_rynok_abbasova_m_k_/216934837134/"
     },
     {
       "id": "yandex-1074711783",
@@ -4820,6 +4844,18 @@
       "org_href": "https://yandex.ru/maps/org/pavlovskaya_ptitsefabrika/39085623365/"
     },
     {
+      "id": "yandex-1734425069",
+      "name": "Перепелиный дворъ",
+      "type": "poultry_farm",
+      "lat": 58.001939,
+      "lon": 56.225176,
+      "address": "Пермь, ул. Пушкина, 104/2, этаж 1",
+      "city": "Пермь",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/yaytso_i_myaso_ptitsy/1734425069/"
+    },
+    {
       "id": "yandex-1237215883",
       "name": "Приосколье",
       "type": "poultry_farm",
@@ -4981,7 +5017,7 @@
       "type": "poultry_farm",
       "lat": 57.044063,
       "lon": 65.71298,
-      "address": "Тюменский муниципальный округ, рабочий посёлок Боровский",
+      "address": "Тюменский муниципальный округ, муниципальное образование посёлок Боровский",
       "city": "Тюмень",
       "rubric": "Птицефабрика",
       "source": "yandex",
@@ -5582,6 +5618,18 @@
       "rubric": "Производственное предприятие",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/freshfudsistem/122019297718/"
+    },
+    {
+      "id": "yandex-33456610734",
+      "name": "Чебаркульская птица",
+      "type": "poultry_farm",
+      "lat": 58.001442,
+      "lon": 56.162838,
+      "address": "Пермь, 3-я Водопроводная ул., 3, стр. 1",
+      "city": "Пермь",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/chebarkulskaya_ptitsa/33456610734/"
     },
     {
       "id": "yandex-1260720923",
