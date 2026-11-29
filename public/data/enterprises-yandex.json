@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 485,
+  "total": 486,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -849,6 +849,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kombiperm/3562803201/"
+    },
+    {
+      "id": "yandex-179896765995",
+      "name": "КомбиПермь",
+      "type": "feed_mill",
+      "lat": 58.004402,
+      "lon": 55.95932,
+      "address": "Пермь, микрорайон Закамск",
+      "city": "Пермь",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombiperm/179896765995/"
     },
     {
       "id": "yandex-132243823033",
@@ -4158,7 +4170,7 @@
       "lon": 56.7143,
       "address": "Пермский муниципальный округ, территория Агросила Птицефабрика Пермская, 10640",
       "city": "Пермь",
-      "rubric": "Сельскохозяйственное предприятие",
+      "rubric": "14",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/agrosila_pticefabrika_permskaya/234096939434/"
     },
