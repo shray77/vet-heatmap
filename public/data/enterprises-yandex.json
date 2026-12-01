@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "sources": [
     "yandex"
   ],
-  "total": 486,
+  "total": 487,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -2459,7 +2459,8 @@
       "address": "Москва, Рябиновая ул., 47, стр. 2",
       "city": "Москва",
       "rubric": "Продукты глубокой заморозки",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agromiks/202158267749/"
     },
     {
       "id": "yandex-76253470770",
@@ -2937,6 +2938,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasko/188479261604/"
+    },
+    {
+      "id": "yandex-93969860600",
+      "name": "Мяско",
+      "type": "meat_plant",
+      "lat": 56.820809,
+      "lon": 60.650475,
+      "address": "Екатеринбург, Сибирский тракт, 12, корп. 2, офис 401, этаж 4",
+      "city": "Екатеринбург",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasko/93969860600/"
     },
     {
       "id": "yandex-163434786818",
@@ -3799,7 +3812,7 @@
       "lat": 55.342273,
       "lon": 35.720133,
       "address": "Московская область, Можайский городской округ, сельское поселение Юрловское",
-      "city": "Тула",
+      "city": "Москва",
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/187535263300/"
@@ -4396,9 +4409,9 @@
       "type": "poultry_farm",
       "lat": 55.734349,
       "lon": 37.567644,
-      "address": "Москва, Большой Саввинский пер., 11, подъезд 3",
+      "address": "Москва, Большой Саввинский пер., 11",
       "city": "Москва",
-      "rubric": "Яйцо и мясо птицы",
+      "rubric": "9",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/gap_resurs/1065485281/"
     },
