@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "sources": [
     "yandex"
   ],
-  "total": 487,
+  "total": 488,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -2916,6 +2916,18 @@
       "org_href": "https://yandex.ru/maps/org/moskovsky_myasopererabatyvayushchy_zavod_kolomenskoye/1235084092/"
     },
     {
+      "id": "yandex-41319946797",
+      "name": "МясСнаб",
+      "type": "meat_plant",
+      "lat": 55.14182,
+      "lon": 61.444083,
+      "address": "Челябинск, ул. Гагарина, 9А, офис 414, этаж 4",
+      "city": "Челябинск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myassnab/41319946797/"
+    },
+    {
       "id": "yandex-203580711971",
       "name": "Мяско",
       "type": "meat_plant",
@@ -4183,7 +4195,7 @@
       "lon": 56.7143,
       "address": "Пермский муниципальный округ, территория Агросила Птицефабрика Пермская, 10640",
       "city": "Пермь",
-      "rubric": "14",
+      "rubric": "Сельскохозяйственное предприятие",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/agrosila_pticefabrika_permskaya/234096939434/"
     },
