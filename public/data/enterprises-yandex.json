@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sources": [
     "yandex"
   ],
-  "total": 488,
+  "total": 505,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -218,6 +218,18 @@
       "source": "yandex"
     },
     {
+      "id": "yandex-203771484452",
+      "name": "Агровет",
+      "type": "feed_mill",
+      "lat": 56.823094,
+      "lon": 60.619079,
+      "address": "Екатеринбург, ул. Белинского, 83, этаж 10",
+      "city": "Екатеринбург",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agrovet/203771484452/"
+    },
+    {
       "id": "yandex-43981598993",
       "name": "Агровита",
       "type": "feed_mill",
@@ -312,6 +324,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/aligo/156291005535/"
+    },
+    {
+      "id": "yandex-3517528455",
+      "name": "Алтай АГРО Лидер",
+      "type": "feed_mill",
+      "lat": 53.349236,
+      "lon": 83.771134,
+      "address": "Барнаул, Деповская ул., 7, офис А1-112, этаж 1",
+      "city": "Барнаул",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/altay_agro_lider/3517528455/"
     },
     {
       "id": "yandex-74227730288",
@@ -566,6 +590,18 @@
       "org_href": "https://yandex.ru/maps/org/vega/147709598579/"
     },
     {
+      "id": "yandex-150994214618",
+      "name": "Вега",
+      "type": "feed_mill",
+      "lat": 54.955195,
+      "lon": 73.28236,
+      "address": "Омск, ул. 22 Декабря, 102, корп. 1",
+      "city": "Омск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/vega/150994214618/"
+    },
+    {
       "id": "yandex-1074084772",
       "name": "Велес",
       "type": "feed_mill",
@@ -692,7 +728,8 @@
       "address": "Москва, ул. Песчаный Карьер, 3",
       "city": "Москва",
       "rubric": "Комбикорма и кормовые добавки",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/zventa/220372757660/"
     },
     {
       "id": "yandex-50680019087",
@@ -1029,6 +1066,18 @@
       "rubric": "Пищевое сырьё",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kombikorm/123414284061/"
+    },
+    {
+      "id": "yandex-118922111100",
+      "name": "Комбикорм",
+      "type": "feed_mill",
+      "lat": 56.844269,
+      "lon": 60.698778,
+      "address": "Екатеринбург, ул. Владимира Высоцкого, 45, корп. 1",
+      "city": "Екатеринбург",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/118922111100/"
     },
     {
       "id": "yandex-217331397527",
@@ -1377,6 +1426,18 @@
       "org_href": "https://yandex.ru/maps/org/kompaniya_po_prodazhe_kombikorma/234573062855/"
     },
     {
+      "id": "yandex-130229670555",
+      "name": "Компилятор",
+      "type": "feed_mill",
+      "lat": 55.755216,
+      "lon": 37.625945,
+      "address": "Москва, ул. Ильинка, 7",
+      "city": "Москва",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kompilyator/130229670555/"
+    },
+    {
       "id": "yandex-73740888376",
       "name": "Корма",
       "type": "feed_mill",
@@ -1553,7 +1614,8 @@
       "address": "Москва, 2-й Обыденский пер., 12А",
       "city": "Москва",
       "rubric": "Комбикорма и кормовые добавки",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/cosmopet/78789796510/"
     },
     {
       "id": "yandex-1133602542",
@@ -1578,6 +1640,18 @@
       "rubric": "Мука и крупы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kurskiy_kombinat_khleboproduktov/1019112626/"
+    },
+    {
+      "id": "yandex-1229162811",
+      "name": "Лузинские экструдированные корма",
+      "type": "feed_mill",
+      "lat": 54.955655,
+      "lon": 73.281884,
+      "address": "Омск, ул. 22 Декабря, 102",
+      "city": "Омск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/luzinskiye_ekstrudirovannyye_korma/1229162811/"
     },
     {
       "id": "yandex-1919539246",
@@ -2043,6 +2117,18 @@
       "org_href": "https://yandex.ru/maps/org/prodo_zerno_kombikorma/1172197424/"
     },
     {
+      "id": "yandex-56613068424",
+      "name": "Продовольствие",
+      "type": "feed_mill",
+      "lat": 53.344715,
+      "lon": 83.756141,
+      "address": "Барнаул, просп. Строителей, 45, подъезд 2",
+      "city": "Барнаул",
+      "rubric": "Зерно и зерноотходы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/gruppa_prodovolstviye/56613068424/"
+    },
+    {
       "id": "yandex-115710572143",
       "name": "Производственная компания Ревикс Доктор Фармер Корма",
       "type": "feed_mill",
@@ -2089,6 +2175,18 @@
       "rubric": "Сельскохозяйственная продукция",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/podvorye/35902554219/"
+    },
+    {
+      "id": "yandex-201602562749",
+      "name": "Родное подворье",
+      "type": "feed_mill",
+      "lat": 53.336164,
+      "lon": 83.683834,
+      "address": "Барнаул, Лазурная ул., 12",
+      "city": "Барнаул",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/rodnoye_podvorye/201602562749/"
     },
     {
       "id": "yandex-69484238001",
@@ -2760,6 +2858,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/klassmyas/146187979655/"
+    },
+    {
+      "id": "yandex-1550739896",
+      "name": "Кпс-Урал",
+      "type": "meat_plant",
+      "lat": 56.87835,
+      "lon": 60.67861,
+      "address": "Екатеринбург, Краснодарская ул., 19, офис 3",
+      "city": "Екатеринбург",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kps_ural/1550739896/"
     },
     {
       "id": "yandex-1066102405",
@@ -3497,6 +3607,18 @@
       "org_href": "https://yandex.ru/maps/org/sibagro/1239514824/"
     },
     {
+      "id": "yandex-26940887827",
+      "name": "Сибирская продовольственная компания",
+      "type": "meat_plant",
+      "lat": 56.818715,
+      "lon": 60.668307,
+      "address": "Екатеринбург, Сибирский тракт, 57, офис 319, этаж 3",
+      "city": "Екатеринбург",
+      "rubric": "Офис организации",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/sibirskaya_prodovolstvennaya_kompaniya/26940887827/"
+    },
+    {
       "id": "yandex-1235157034",
       "name": "Сибирский торговый центр",
       "type": "meat_plant",
@@ -4087,7 +4209,7 @@
       "lon": 46.489837,
       "address": "Саратовская область, Энгельсский район",
       "city": "Саратов",
-      "rubric": "Животноводческое хозяйство",
+      "rubric": "3",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinokompleks_khvalynskiy/48639672969/"
     },
@@ -4464,6 +4586,18 @@
       "org_href": "https://yandex.ru/maps/org/damate/1659802500/"
     },
     {
+      "id": "yandex-53261845654",
+      "name": "Деревенская птица",
+      "type": "poultry_farm",
+      "lat": 51.608508,
+      "lon": 46.011089,
+      "address": "Саратов, ул. имени С.Ф. Тархова, 44А",
+      "city": "Саратов",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/derevenskaya_ptitsa/53261845654/"
+    },
+    {
       "id": "yandex-1255088357",
       "name": "Дмитрий и Надежда",
       "type": "poultry_farm",
@@ -4605,6 +4739,30 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/irtyshskaya_ptitsefabrika/11776585538/"
+    },
+    {
+      "id": "yandex-16801152915",
+      "name": "Иртышская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 55.045166,
+      "lon": 73.424509,
+      "address": "Омск, 21-я Амурская ул., 41/4",
+      "city": "Омск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/irtyshskaya_ptitsefabrika/16801152915/"
+    },
+    {
+      "id": "yandex-27381692338",
+      "name": "Иртышская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 55.032805,
+      "lon": 73.274194,
+      "address": "Омск, микрорайон Городок Нефтяников, ул. 20-го Партсъезда, 35",
+      "city": "Омск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/irtyshskaya_ptitsefabrika/27381692338/"
     },
     {
       "id": "yandex-71957703711",
@@ -4939,6 +5097,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/prioskolye_k/1020634460/"
+    },
+    {
+      "id": "yandex-167935769650",
+      "name": "Продо птицефабрика сибирская",
+      "type": "poultry_farm",
+      "lat": 54.993422,
+      "lon": 73.355995,
+      "address": "Омск, ул. Фрунзе, 1, корп. 4, офис 715, этаж 7",
+      "city": "Омск",
+      "rubric": "Офис организации",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/prodo_ptitsefabrika_sibirskaya/167935769650/"
     },
     {
       "id": "yandex-1378820736",
@@ -5466,6 +5636,18 @@
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_sverdlovskaya/1743097843/"
     },
     {
+      "id": "yandex-152792585144",
+      "name": "Свердловская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 56.832635,
+      "lon": 60.635815,
+      "address": "Екатеринбург, Восточная ул., 11В",
+      "city": "Екатеринбург",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/sverdlovskaya_ptitsefabrika/152792585144/"
+    },
+    {
       "id": "yandex-179015709498",
       "name": "Сибирская Птица",
       "type": "poultry_farm",
@@ -5633,6 +5815,18 @@
       "org_href": "https://yandex.ru/maps/org/utkahouse/5051473093/"
     },
     {
+      "id": "yandex-144282690105",
+      "name": "ФермаПтиц",
+      "type": "poultry_farm",
+      "lat": 56.81608,
+      "lon": 60.619735,
+      "address": "Екатеринбург, ул. Белинского, 120, этаж 1",
+      "city": "Екатеринбург",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/fermaptits/144282690105/"
+    },
+    {
       "id": "yandex-1007797321",
       "name": "Фрегат-юг",
       "type": "poultry_farm",
@@ -5787,6 +5981,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/yaytso/1041616813/"
+    },
+    {
+      "id": "yandex-205183409136",
+      "name": "Яйцо",
+      "type": "poultry_farm",
+      "lat": 54.985953,
+      "lon": 73.309309,
+      "address": "Омск, ул. 70 лет Октября, 5/1, этаж 1",
+      "city": "Омск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/yaytso/205183409136/"
     },
     {
       "id": "yandex-153246520051",
