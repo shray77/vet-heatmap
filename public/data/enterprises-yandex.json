@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sources": [
     "yandex"
   ],
-  "total": 506,
+  "total": 523,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -276,6 +276,30 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/agrokormservis_plyus/118636638000/"
+    },
+    {
+      "id": "yandex-1059869334",
+      "name": "Агрокормсервис плюс",
+      "type": "feed_mill",
+      "lat": 45.055868,
+      "lon": 41.910523,
+      "address": "Ставрополь, Промышленный район, микрорайон № 20, 2-я Промышленная ул., 11, подъезд 2, этаж 2",
+      "city": "Ставрополь",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agrokormservis_plyus/1059869334/"
+    },
+    {
+      "id": "yandex-151082296933",
+      "name": "Агрокормсервис плюс",
+      "type": "feed_mill",
+      "lat": 45.129737,
+      "lon": 41.938343,
+      "address": "село Верхнерусское, Батайская ул., 20А",
+      "city": "Ставрополь",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agrokormservice_plus/151082296933/"
     },
     {
       "id": "yandex-193269112001",
@@ -1092,6 +1116,18 @@
       "org_href": "https://yandex.ru/maps/org/kombikorm/118922111100/"
     },
     {
+      "id": "yandex-245207889039",
+      "name": "Комбикорм",
+      "type": "feed_mill",
+      "lat": 55.850454,
+      "lon": 49.128414,
+      "address": "Казань, ул. Михаила Миля, 61/8",
+      "city": "Казань",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/245207889039/"
+    },
+    {
       "id": "yandex-217331397527",
       "name": "Комбикорм 72",
       "type": "feed_mill",
@@ -1366,6 +1402,18 @@
       "org_href": "https://yandex.ru/maps/org/kombikorma_i_kormovyye_dobavki/220379776922/"
     },
     {
+      "id": "yandex-51464033050",
+      "name": "Комбикорма и кормовые добавки",
+      "type": "feed_mill",
+      "lat": 45.138792,
+      "lon": 41.968966,
+      "address": "село Верхнерусское, Батайская ул., 41А",
+      "city": "Ставрополь",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorma_i_kormovyye_dobavki/51464033050/"
+    },
+    {
       "id": "yandex-137249674647",
       "name": "Комбикорма. Петергоф",
       "type": "feed_mill",
@@ -1388,6 +1436,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/krasnoyarsky_kombikormovy_zavod/1088610031/"
+    },
+    {
+      "id": "yandex-186392093411",
+      "name": "Комбикормовый завод (Светлоград  3-й Промышленный пр.)",
+      "type": "feed_mill",
+      "lat": 45.367289,
+      "lon": 42.81103,
+      "address": "Светлоград, 3-й Промышленный пр., 1",
+      "city": "Ставрополь",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/melnichno_kombikormovy_kompleks_ip/186392093411/"
     },
     {
       "id": "yandex-4141916127",
@@ -1474,6 +1534,18 @@
       "org_href": "https://yandex.ru/maps/org/korma/46797635124/"
     },
     {
+      "id": "yandex-213091547972",
+      "name": "Корма",
+      "type": "feed_mill",
+      "lat": 54.12923,
+      "lon": 37.659893,
+      "address": "Тульская область, городской округ Тула, деревня Малая Еловая",
+      "city": "Тула",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/korma/213091547972/"
+    },
+    {
       "id": "yandex-59367542100",
       "name": "Корма 57",
       "type": "feed_mill",
@@ -1496,6 +1568,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kompanija_po_prodazhe_kombikorma_zerna_i_otrubej/37661915608/"
+    },
+    {
+      "id": "yandex-12082599657",
+      "name": "Корма Промикз",
+      "type": "feed_mill",
+      "lat": 45.055945,
+      "lon": 41.99606,
+      "address": "Ставрополь, Гражданская ул., 4",
+      "city": "Ставрополь",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/korma_promikz/12082599657/"
     },
     {
       "id": "yandex-64904655278",
@@ -2153,6 +2237,18 @@
       "org_href": "https://yandex.ru/maps/org/proizvodstvennaya_kompaniya_reviks_doktor_farmer_korma/115710572143/"
     },
     {
+      "id": "yandex-1157928614",
+      "name": "ПрофКорм",
+      "type": "feed_mill",
+      "lat": 59.93786,
+      "lon": 30.265823,
+      "address": "Санкт-Петербург, 18-я линия Васильевского острова, 29И",
+      "city": "Санкт-Петербург",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/profcorm_ltd/1157928614/"
+    },
+    {
       "id": "yandex-76385465172",
       "name": "Пять звёзд",
       "type": "feed_mill",
@@ -2319,6 +2415,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svoyo/164533845886/"
+    },
+    {
+      "id": "yandex-148669133523",
+      "name": "Север-Балт",
+      "type": "feed_mill",
+      "lat": 59.85158,
+      "lon": 30.315967,
+      "address": "Санкт-Петербург, Ленинский просп., 159, литера А, помещение 3H, офис 4-Д",
+      "city": "Санкт-Петербург",
+      "rubric": "Ветеринарные препараты и оборудование",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/sever_balt/148669133523/"
     },
     {
       "id": "yandex-172942103070",
@@ -2511,6 +2619,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/td_ekoprod/1155156162/"
+    },
+    {
+      "id": "yandex-1118468018",
+      "name": "Элест",
+      "type": "feed_mill",
+      "lat": 59.88242,
+      "lon": 30.413407,
+      "address": "Санкт-Петербург, Железнодорожный просп., 45И",
+      "city": "Санкт-Петербург",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/npf_elest/1118468018/"
     },
     {
       "id": "yandex-1886144876",
@@ -2765,6 +2885,18 @@
       "org_href": "https://yandex.ru/maps/org/delo_vkusa/71149123310/"
     },
     {
+      "id": "yandex-1009152333",
+      "name": "Диетпродукт",
+      "type": "meat_plant",
+      "lat": 59.904288,
+      "lon": 30.250642,
+      "address": "Санкт-Петербург, наб. реки Екатерингофки, 25",
+      "city": "Санкт-Петербург",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/diyetprodukt/1009152333/"
+    },
+    {
       "id": "yandex-1069119290",
       "name": "Добрич",
       "type": "meat_plant",
@@ -2846,6 +2978,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/istraproduct/183034119994/"
+    },
+    {
+      "id": "yandex-1769647901",
+      "name": "Ишимский мясокомбинат",
+      "type": "meat_plant",
+      "lat": 57.153605,
+      "lon": 65.465796,
+      "address": "Тюмень, Аккумуляторная ул., 1, стр. 16",
+      "city": "Тюмень",
+      "rubric": "Офис продаж",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ishimskiy_myasokombinat/1769647901/"
     },
     {
       "id": "yandex-1084149573",
@@ -3122,6 +3266,18 @@
       "org_href": "https://yandex.ru/maps/org/myasnaya_produktsiya_optom/121166636801/"
     },
     {
+      "id": "yandex-1397285139",
+      "name": "Мясная сказка",
+      "type": "meat_plant",
+      "lat": 57.176826,
+      "lon": 65.477797,
+      "address": "Тюмень, ул. Бабарынка, 20А/2",
+      "city": "Тюмень",
+      "rubric": "Продукты глубокой заморозки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasnaya_skazka/1397285139/"
+    },
+    {
       "id": "yandex-117934706634",
       "name": "Мясное раздолье",
       "type": "meat_plant",
@@ -3216,6 +3372,18 @@
       "org_href": "https://yandex.ru/maps/org/myasorybka/197480212817/"
     },
     {
+      "id": "yandex-172427122075",
+      "name": "Мясоет",
+      "type": "meat_plant",
+      "lat": 59.894789,
+      "lon": 30.37301,
+      "address": "Санкт-Петербург, ул. Салова, 27Б",
+      "city": "Санкт-Петербург",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasoet/172427122075/"
+    },
+    {
       "id": "yandex-118536678306",
       "name": "Мясокомбинат Иркутский",
       "type": "meat_plant",
@@ -3262,6 +3430,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasokombinat_chernysheva/72677230802/"
+    },
+    {
+      "id": "yandex-68834292386",
+      "name": "Мясоопт",
+      "type": "meat_plant",
+      "lat": 59.904762,
+      "lon": 30.245342,
+      "address": "Санкт-Петербург, Невельская ул., 7К",
+      "city": "Санкт-Петербург",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasoopt/68834292386/"
     },
     {
       "id": "yandex-21078594345",
@@ -3419,6 +3599,18 @@
       "org_href": "https://yandex.ru/maps/org/permskoye_myasopererabatyvayushcheye_predpriyatiye/61213309931/"
     },
     {
+      "id": "yandex-86767591345",
+      "name": "Петробалт",
+      "type": "meat_plant",
+      "lat": 59.902686,
+      "lon": 30.292602,
+      "address": "Санкт-Петербург, ул. Шкапина, 50",
+      "city": "Санкт-Петербург",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/petrobalt/86767591345/"
+    },
+    {
       "id": "yandex-101051147903",
       "name": "Поволжский",
       "type": "meat_plant",
@@ -3517,11 +3709,23 @@
       "type": "meat_plant",
       "lat": 57.129954,
       "lon": 65.550561,
-      "address": "Тюмень, Молодёжная ул., 80, стр. 4",
+      "address": "Тюмень, Молодёжная ул., 80, стр. 4, склад 3/26",
       "city": "Тюмень",
-      "rubric": "6",
+      "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/optovo_roznichnaya_kompaniya_region_khalyal/1401140706/"
+    },
+    {
+      "id": "yandex-1825050523",
+      "name": "Ромкор",
+      "type": "meat_plant",
+      "lat": 57.157583,
+      "lon": 65.459292,
+      "address": "Тюмень, Авторемонтная ул., 18, стр. 5",
+      "city": "Тюмень",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/romcor/1825050523/"
     },
     {
       "id": "yandex-171455807313",
@@ -3959,7 +4163,7 @@
       "lat": 55.342273,
       "lon": 35.720133,
       "address": "Московская область, Можайский городской округ, сельское поселение Юрловское",
-      "city": "Москва",
+      "city": "Тула",
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/187535263300/"
