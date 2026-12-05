@@ -275,7 +275,7 @@
       "city": "Ставрополь",
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
-      "org_href": "https://yandex.ru/maps/org/agrokormservis_plyus/118636638000/"
+      "org_href": "https://yandex.ru/maps/org/agrokormservice_plus/118636638000/"
     },
     {
       "id": "yandex-1059869334",
@@ -3709,9 +3709,9 @@
       "type": "meat_plant",
       "lat": 57.129954,
       "lon": 65.550561,
-      "address": "Тюмень, Молодёжная ул., 80, стр. 4, склад 3/26",
+      "address": "Тюмень, Молодёжная ул., 80, стр. 4",
       "city": "Тюмень",
-      "rubric": "Мясная продукция оптом",
+      "rubric": "6",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/optovo_roznichnaya_kompaniya_region_khalyal/1401140706/"
     },
