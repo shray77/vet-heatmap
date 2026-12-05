@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 523,
+  "total": 527,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -1126,6 +1126,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kombikorm/245207889039/"
+    },
+    {
+      "id": "yandex-112146027567",
+      "name": "Комбикорм",
+      "type": "feed_mill",
+      "lat": 54.185458,
+      "lon": 37.736154,
+      "address": "д. Сеженские Выселки, 53Б",
+      "city": "Тула",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/112146027567/"
     },
     {
       "id": "yandex-217331397527",
@@ -2962,10 +2974,11 @@
       "type": "meat_plant",
       "lat": 59.992148,
       "lon": 30.416576,
-      "address": "просп. Непокорённых, 63, корп. 46, Санкт-Петербург",
+      "address": "Санкт-Петербург, просп. Непокорённых, 63, корп. 46",
       "city": "Санкт-Петербург",
       "rubric": "Склад",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/iney/37535136183/"
     },
     {
       "id": "yandex-183034119994",
@@ -3987,6 +4000,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/fermerskiy_mini_rynok_abbasova_m_k_/216934837134/"
+    },
+    {
+      "id": "yandex-1341934064",
+      "name": "Хозяюшка",
+      "type": "meat_plant",
+      "lat": 56.03259,
+      "lon": 93.020188,
+      "address": "Красноярск, Солнечная ул., 12, стр. 1",
+      "city": "Красноярск",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kompaniya_khozyayushka/1341934064/"
     },
     {
       "id": "yandex-1074711783",
@@ -5113,6 +5138,18 @@
       "org_href": "https://yandex.ru/maps/org/lisko_broyler/63118276890/"
     },
     {
+      "id": "yandex-1625846862",
+      "name": "Ломоносовская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 59.815776,
+      "lon": 29.988945,
+      "address": "д. Горбунки, 100",
+      "city": "Санкт-Петербург",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ptitsefabrika_severnaya/1625846862/"
+    },
+    {
       "id": "yandex-230037178794",
       "name": "Межениновская птицефабрика",
       "type": "poultry_farm",
@@ -5446,6 +5483,18 @@
       "rubric": "Птицефабрика",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_borovskaya_imeni_a_a_sozonova_ploshchadka_2/238639117004/"
+    },
+    {
+      "id": "yandex-1195613186",
+      "name": "Птицефабрика Заря",
+      "type": "poultry_farm",
+      "lat": 56.192625,
+      "lon": 92.675092,
+      "address": "п. г. т. Емельяново, Спортивная ул., 5",
+      "city": "Красноярск",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/zarya_ptitsefabrika/1195613186/"
     },
     {
       "id": "yandex-178010714923",
