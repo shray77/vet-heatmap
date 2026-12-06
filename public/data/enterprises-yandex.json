@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 527,
+  "total": 544,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -28,6 +28,18 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/glyanets/71094848608/"
+    },
+    {
+      "id": "yandex-134126121008",
+      "name": "Животноводческий комплекс",
+      "type": "cattle_farm",
+      "lat": 50.709987,
+      "lon": 40.978996,
+      "address": "Воронежская область, Воробьёвский район, село Березовка",
+      "city": "Воронеж",
+      "rubric": "Аграрная инфраструктура",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/zhivotnovodcheskiy_kompleks/134126121008/"
     },
     {
       "id": "yandex-1163168216",
@@ -147,6 +159,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/prokorm/68093466689/"
+    },
+    {
+      "id": "yandex-133618071601",
+      "name": "Pedigree",
+      "type": "feed_mill",
+      "lat": 52.27998,
+      "lon": 104.252094,
+      "address": "Иркутск, ул. Гоголя, 44, павильон 401, этаж 1",
+      "city": "Иркутск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/pedigree/133618071601/"
     },
     {
       "id": "yandex-4251626851",
@@ -1138,6 +1162,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kombikorm/112146027567/"
+    },
+    {
+      "id": "yandex-37787899041",
+      "name": "Комбикорм",
+      "type": "feed_mill",
+      "lat": 51.644358,
+      "lon": 39.137747,
+      "address": "Воронеж, просп. Патриотов, 11Б",
+      "city": "Воронеж",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/37787899041/"
     },
     {
       "id": "yandex-217331397527",
@@ -2489,6 +2525,18 @@
       "org_href": "https://yandex.ru/maps/org/titan_agro/114813025024/"
     },
     {
+      "id": "yandex-181447706476",
+      "name": "Тк9",
+      "type": "feed_mill",
+      "lat": 51.619721,
+      "lon": 39.244565,
+      "address": "Воронеж, ул. Небольсина, 3А, офис 213, этаж 2",
+      "city": "Воронеж",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tk9/181447706476/"
+    },
+    {
       "id": "yandex-1044798897",
       "name": "Трейдер",
       "type": "feed_mill",
@@ -2679,6 +2727,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/southern_feeds/1198406150/"
+    },
+    {
+      "id": "yandex-1101505106",
+      "name": "АГРО",
+      "type": "meat_plant",
+      "lat": 51.665568,
+      "lon": 39.188249,
+      "address": "Воронеж, Кольцовская ул., 58А, офис 616, этаж 6",
+      "city": "Воронеж",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agro/1101505106/"
     },
     {
       "id": "yandex-74643151101",
@@ -4117,7 +4177,7 @@
       "lon": 39.317823,
       "address": "Воронежская область, Каменский район, Тхоревское сельское поселение",
       "city": "Воронеж",
-      "rubric": "1",
+      "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kompaniya_rusmit_svinokompleks/225654329932/"
     },
@@ -4309,7 +4369,7 @@
       "lon": 40.268568,
       "address": "Воронежская область, Павловский район, Петровское сельское поселение",
       "city": "Воронеж",
-      "rubric": "1",
+      "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinokompleks_agroeko/133448175730/"
     },
@@ -4504,6 +4564,18 @@
       "org_href": "https://yandex.ru/maps/org/strigunovskiy_svinokompleks/80045600582/"
     },
     {
+      "id": "yandex-230985551025",
+      "name": "ТопАгро",
+      "type": "pig_farm",
+      "lat": 48.945593,
+      "lon": 44.221034,
+      "address": "посёлок Самофаловка, Проезжий пер., 19",
+      "city": "Волгоград",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/topagro/230985551025/"
+    },
+    {
       "id": "yandex-23860946598",
       "name": "BelBird",
       "type": "poultry_farm",
@@ -4660,6 +4732,18 @@
       "org_href": "https://yandex.ru/maps/org/belgorodskaya_indeyka_ofis/88151242690/"
     },
     {
+      "id": "yandex-88347976823",
+      "name": "Белоречье",
+      "type": "poultry_farm",
+      "lat": 52.282889,
+      "lon": 104.295743,
+      "address": "Иркутск, ул. Чехова, 22, этаж 1",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/belorechye/88347976823/"
+    },
+    {
       "id": "yandex-1105566461",
       "name": "Благодатское",
       "type": "poultry_farm",
@@ -4754,6 +4838,18 @@
       "rubric": "Птицефабрика",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/vip_ferma/1305387257/"
+    },
+    {
+      "id": "yandex-138556444595",
+      "name": "Вкусная птица",
+      "type": "poultry_farm",
+      "lat": 51.662535,
+      "lon": 39.196119,
+      "address": "Воронеж, Пушкинская ул., 8, этаж 1",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/vkusnaya_ptitsa/138556444595/"
     },
     {
       "id": "yandex-128009370092",
@@ -5138,6 +5234,30 @@
       "org_href": "https://yandex.ru/maps/org/lisko_broyler/63118276890/"
     },
     {
+      "id": "yandex-17112788874",
+      "name": "Лиско-бройлер",
+      "type": "poultry_farm",
+      "lat": 51.678104,
+      "lon": 39.141601,
+      "address": "Воронеж, ул. 9 Января, 134",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/lisko_broyler/17112788874/"
+    },
+    {
+      "id": "yandex-133752404801",
+      "name": "Лиско-бройлер",
+      "type": "poultry_farm",
+      "lat": 51.662535,
+      "lon": 39.196119,
+      "address": "Воронеж, Пушкинская ул., 8",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/lisko_broyler/133752404801/"
+    },
+    {
       "id": "yandex-1625846862",
       "name": "Ломоносовская птицефабрика",
       "type": "poultry_farm",
@@ -5162,6 +5282,42 @@
       "org_href": "https://yandex.ru/maps/org/mezheninovskaya_ptitsefabrika/230037178794/"
     },
     {
+      "id": "yandex-83585979251",
+      "name": "Межениновская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 52.282889,
+      "lon": 104.295743,
+      "address": "Иркутск, ул. Чехова, 22, этаж 1",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/mezheninovskaya_ptitsefabrika/83585979251/"
+    },
+    {
+      "id": "yandex-105309660429",
+      "name": "Межениновская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 52.250846,
+      "lon": 104.354197,
+      "address": "Иркутск, микрорайон Солнечный",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/mezheninovskaya_ptitsefabrika/105309660429/"
+    },
+    {
+      "id": "yandex-97057051043",
+      "name": "Межениновская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 52.27998,
+      "lon": 104.252094,
+      "address": "Иркутск, ул. Гоголя, 44, павильон 112",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/mezheninovskaya_ptitsefabrika/97057051043/"
+    },
+    {
       "id": "yandex-1193631727",
       "name": "Морозовская птицефабрика",
       "type": "poultry_farm",
@@ -5172,6 +5328,30 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/morozovskaya_ptitsefabrika/1193631727/"
+    },
+    {
+      "id": "yandex-237626721710",
+      "name": "Мясо птицы",
+      "type": "poultry_farm",
+      "lat": 51.644118,
+      "lon": 39.14743,
+      "address": "Воронеж, ул. Кривошеина, 66Г",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myaso_ptitsy/237626721710/"
+    },
+    {
+      "id": "yandex-26848774906",
+      "name": "Мясо птицы",
+      "type": "poultry_farm",
+      "lat": 51.651643,
+      "lon": 39.178679,
+      "address": "Воронеж, улица Моисеева",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myaso_ptitsy/26848774906/"
     },
     {
       "id": "yandex-104689844768",
@@ -6117,6 +6297,18 @@
       "org_href": "https://yandex.ru/maps/org/freshfudsistem/122019297718/"
     },
     {
+      "id": "yandex-166704874991",
+      "name": "Царицынский бройлер",
+      "type": "poultry_farm",
+      "lat": 48.697976,
+      "lon": 44.376748,
+      "address": "Волгоград, Дунайская ул., 3",
+      "city": "Волгоград",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tsaritsynskiy_broyler/166704874991/"
+    },
+    {
       "id": "yandex-33456610734",
       "name": "Чебаркульская птица",
       "type": "poultry_farm",
@@ -6261,6 +6453,18 @@
       "org_href": "https://yandex.ru/maps/org/yaytso/205183409136/"
     },
     {
+      "id": "yandex-9973128463",
+      "name": "Яйцо",
+      "type": "poultry_farm",
+      "lat": 51.743362,
+      "lon": 36.239285,
+      "address": "Курск, Краснознамённая ул., 22А",
+      "city": "Курск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/yaytso_kurinoye_optom/9973128463/"
+    },
+    {
       "id": "yandex-153246520051",
       "name": "Яйцо благодатское",
       "type": "poultry_farm",
@@ -6280,7 +6484,7 @@
       "lon": 49.078154,
       "address": "Казань, ул. Декабристов, 185В",
       "city": "Казань",
-      "rubric": "Яйцо и мясо птицы",
+      "rubric": "3",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/td_yaytso_ofitsialny_diler_vyatsko_polyanskoy_ptitsefabriki/1023213581/"
     },
