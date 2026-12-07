@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sources": [
     "yandex"
   ],
@@ -40,18 +40,6 @@
       "rubric": "Аграрная инфраструктура",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/zhivotnovodcheskiy_kompleks/134126121008/"
-    },
-    {
-      "id": "yandex-1163168216",
-      "name": "Омскплем",
-      "type": "cattle_farm",
-      "lat": 55.051953,
-      "lon": 73.5162,
-      "address": "Омск, микрорайон Загородный, 52",
-      "city": "Омск",
-      "rubric": "Добавить фото или видео",
-      "source": "yandex",
-      "org_href": "https://yandex.ru/maps/org/omskplem/1163168216/"
     },
     {
       "id": "yandex-1111942529",
@@ -4180,6 +4168,18 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kompaniya_rusmit_svinokompleks/225654329932/"
+    },
+    {
+      "id": "yandex-1163168216",
+      "name": "Омскплем",
+      "type": "pig_farm",
+      "lat": 55.051953,
+      "lon": 73.5162,
+      "address": "Омск, микрорайон Загородный, 52",
+      "city": "Омск",
+      "rubric": "Добавить фото или видео",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/omskplem/1163168216/"
     },
     {
       "id": "yandex-41895709038",
