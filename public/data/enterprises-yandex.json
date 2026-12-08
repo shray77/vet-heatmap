@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sources": [
     "yandex"
   ],
@@ -4369,7 +4369,7 @@
       "lon": 40.268568,
       "address": "Воронежская область, Павловский район, Петровское сельское поселение",
       "city": "Воронеж",
-      "rubric": "Животноводческое хозяйство",
+      "rubric": "1",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinokompleks_agroeko/133448175730/"
     },
@@ -4511,7 +4511,7 @@
       "lon": 46.489837,
       "address": "Саратовская область, Энгельсский район",
       "city": "Саратов",
-      "rubric": "3",
+      "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinokompleks_khvalynskiy/48639672969/"
     },
@@ -6484,7 +6484,7 @@
       "lon": 49.078154,
       "address": "Казань, ул. Декабристов, 185В",
       "city": "Казань",
-      "rubric": "3",
+      "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/td_yaytso_ofitsialny_diler_vyatsko_polyanskoy_ptitsefabriki/1023213581/"
     },
