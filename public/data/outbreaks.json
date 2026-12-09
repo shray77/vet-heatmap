@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sources": [
     "wahis",
     "fsvps"
   ],
-  "total_outbreaks": 3003,
+  "total_outbreaks": 3010,
   "outbreaks": [
     {
       "id": 1,
@@ -8484,10 +8484,7 @@
       "status": "Resolved",
       "source": "wahis",
       "notes": "Classical Swine Fever",
-      "federal_district": "ДФО",
-      "lat": 43.893555186783225,
-      "lon": 131.76780130103444,
-      "geocode_source": "region_centroid"
+      "federal_district": "ДФО"
     },
     {
       "id": 419,
@@ -11691,10 +11688,7 @@
       "status": "Resolved",
       "source": "fsvps",
       "notes": "Anthrax",
-      "federal_district": "СФО",
-      "lat": 52.88294384664482,
-      "lon": 84.24782126100837,
-      "geocode_source": "region_centroid"
+      "federal_district": "СФО"
     },
     {
       "id": 576,
@@ -12203,8 +12197,8 @@
       "source": "fsvps",
       "notes": "Anthrax",
       "federal_district": "ДФО",
-      "lat": 52.464336885204574,
-      "lon": 107.5064034564749,
+      "lat": 52.26433688520457,
+      "lon": 106.9064034564749,
       "geocode_source": "region_centroid"
     },
     {
@@ -12601,10 +12595,7 @@
       "status": "Resolved",
       "source": "fsvps",
       "notes": "Anthrax",
-      "federal_district": "СФО",
-      "lat": 51.63404903457135,
-      "lon": 94.00458198399298,
-      "geocode_source": "region_centroid"
+      "federal_district": "СФО"
     },
     {
       "id": 621,
@@ -19998,8 +19989,8 @@
       "source": "wahis",
       "notes": "African Swine Fever",
       "federal_district": "ПФО",
-      "lat": 53.29776526925107,
-      "lon": 50.35527336374155,
+      "lat": 53.59776526925107,
+      "lon": 50.30527336374155,
       "geocode_source": "region_centroid"
     },
     {
@@ -23839,8 +23830,8 @@
       "source": "fsvps",
       "notes": "Enzootic Bovine Leukosis",
       "federal_district": "УрФО",
-      "lat": 56.93434548555223,
-      "lon": 60.54425152895593,
+      "lat": 58.13434548555223,
+      "lon": 59.94425152895593,
       "geocode_source": "region_centroid"
     },
     {
@@ -23859,7 +23850,7 @@
       "notes": "Classical Swine Fever",
       "federal_district": "ДФО",
       "lat": 50.32820700743001,
-      "lon": 128.07439010365047,
+      "lon": 127.57439010365047,
       "geocode_source": "region_centroid"
     },
     {
@@ -23896,8 +23887,8 @@
       "source": "fsvps",
       "notes": "Rabies",
       "federal_district": "ДФО",
-      "lat": 46.73193664735067,
-      "lon": 142.58446732796406,
+      "lat": 49.83193664735067,
+      "lon": 142.88446732796407,
       "geocode_source": "region_centroid"
     },
     {
@@ -24047,10 +24038,7 @@
       "status": "Resolved",
       "source": "fsvps",
       "notes": "Equine Infectious Anemia",
-      "federal_district": "ДФО",
-      "lat": 62.10472014510709,
-      "lon": 129.54484671984227,
-      "geocode_source": "region_centroid"
+      "federal_district": "ДФО"
     },
     {
       "id": 1183,
@@ -24067,8 +24055,8 @@
       "source": "fsvps",
       "notes": "Avian Influenza (HPAI H5)",
       "federal_district": "ПФО",
-      "lat": 53.12342795616148,
-      "lon": 43.728758143150955,
+      "lat": 52.923427956161476,
+      "lon": 44.728758143150955,
       "geocode_source": "region_centroid"
     },
     {
@@ -24162,8 +24150,8 @@
       "source": "fsvps",
       "notes": "African Swine Fever",
       "federal_district": "ПФО",
-      "lat": 53.24962511143183,
-      "lon": 44.24539495441388,
+      "lat": 53.04962511143183,
+      "lon": 45.24539495441388,
       "geocode_source": "region_centroid"
     },
     {
@@ -24181,7 +24169,7 @@
       "source": "fsvps",
       "notes": "Avian Influenza (HPAI H5)",
       "federal_district": "УрФО",
-      "lat": 57.240250326565025,
+      "lat": 57.04025032656502,
       "lon": 65.51558260770744,
       "geocode_source": "region_centroid"
     },
@@ -24220,7 +24208,7 @@
       "notes": "Rabies",
       "federal_district": "СФО",
       "lat": 56.448393028587,
-      "lon": 84.7723230436801,
+      "lon": 84.8423230436801,
       "geocode_source": "region_centroid"
     },
     {
@@ -24315,7 +24303,7 @@
       "notes": "Rabies",
       "federal_district": "ДФО",
       "lat": 50.100034743180345,
-      "lon": 127.98326794030605,
+      "lon": 127.48326794030605,
       "geocode_source": "region_centroid"
     },
     {
@@ -24427,10 +24415,7 @@
       "status": "Ongoing",
       "source": "fsvps",
       "notes": "African Swine Fever",
-      "federal_district": "ПФО",
-      "lat": 54.18646005379201,
-      "lon": 48.382480787109756,
-      "geocode_source": "region_centroid"
+      "federal_district": "ПФО"
     },
     {
       "id": 1203,
@@ -24447,8 +24432,8 @@
       "source": "fsvps",
       "notes": "Avian Influenza (HPAI H5)",
       "federal_district": "СФО",
-      "lat": 53.188331775322126,
-      "lon": 83.82254392219265,
+      "lat": 52.688331775322126,
+      "lon": 82.82254392219265,
       "geocode_source": "region_centroid"
     },
     {
@@ -24465,10 +24450,7 @@
       "status": "Ongoing",
       "source": "fsvps",
       "notes": "Rabies",
-      "federal_district": "СФО",
-      "lat": 55.92823490340785,
-      "lon": 92.8339207211453,
-      "geocode_source": "region_centroid"
+      "federal_district": "СФО"
     },
     {
       "id": 1205,
@@ -24524,7 +24506,7 @@
       "notes": "Rabies",
       "federal_district": "ДФО",
       "lat": 48.62785768342037,
-      "lon": 134.71705458936717,
+      "lon": 135.11705458936717,
       "geocode_source": "region_centroid"
     },
     {
@@ -57346,7 +57328,7 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.10-05.11.2026.pdf",
       "notes": "Лейкоз КРС — Тюменская область",
       "federal_district": "УрФО",
-      "lat": 57.09354093890027,
+      "lat": 56.893540938900266,
       "lon": 65.61937834057959,
       "geocode_source": "region_centroid"
     },
@@ -57366,8 +57348,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.10-05.11.2026.pdf",
       "notes": "Лептоспироз — Свердловская область",
       "federal_district": "УрФО",
-      "lat": 56.531916945201644,
-      "lon": 60.77624577737436,
+      "lat": 57.73191694520165,
+      "lon": 60.17624577737436,
       "geocode_source": "region_centroid"
     },
     {
@@ -57386,7 +57368,7 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.10-05.11.2026.pdf",
       "notes": "Трихинеллёз — Тюменская область",
       "federal_district": "УрФО",
-      "lat": 56.99474215820155,
+      "lat": 56.794742158201544,
       "lon": 65.42934223740001,
       "geocode_source": "region_centroid"
     },
@@ -57406,8 +57388,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/06.11.2026г.pdf",
       "notes": "Бруцеллёз — Алтайский край | Бруцеллёз — Алтайский край",
       "federal_district": "СФО",
-      "lat": 52.75382242864962,
-      "lon": 84.24338262227435,
+      "lat": 52.25382242864962,
+      "lon": 83.24338262227435,
       "geocode_source": "region_centroid"
     },
     {
@@ -57446,9 +57428,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/06.11.2026г.pdf",
       "notes": "Бешенство животных — Орловская область (Сосковский район)",
       "federal_district": "ЦФО",
-      "lat": 52.742656,
-      "lon": 35.3808815,
-      "geocode_source": "nominatim"
+      "lat": 53.03867138173263,
+      "lon": 36.26483649378642,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2857,
@@ -57487,7 +57469,7 @@
       "notes": "бруцеллёз — Амурская область",
       "federal_district": "ДФО",
       "lat": 50.360673820113384,
-      "lon": 128.22420349220764,
+      "lon": 127.72420349220764,
       "geocode_source": "region_centroid"
     },
     {
@@ -57506,8 +57488,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/06.11.2026г.pdf",
       "notes": "Лейкоз КРС — Алтайский край | Лейкоз КРС — Алтайский край",
       "federal_district": "СФО",
-      "lat": 52.99083024584424,
-      "lon": 83.95310884437497,
+      "lat": 52.49083024584424,
+      "lon": 82.95310884437497,
       "geocode_source": "region_centroid"
     },
     {
@@ -57546,9 +57528,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/09.11.2026г.pdf",
       "notes": "Бешенство животных — Самарская область | Бешенство животных — Самарская область (Сергиевский район)",
       "federal_district": "ПФО",
-      "lat": 53.9499989,
-      "lon": 51.0619838,
-      "geocode_source": "nominatim"
+      "lat": 53.396777379125915,
+      "lon": 49.9293811283807,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2862,
@@ -57606,9 +57588,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/09.11.2026г.pdf",
       "notes": "Бешенство животных — Омская область (Тюкалинский район)",
       "federal_district": "СФО",
-      "lat": 55.9723229,
-      "lon": 72.3960843,
-      "geocode_source": "nominatim"
+      "lat": 55.02904692824981,
+      "lon": 73.43296239042627,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2865,
@@ -57646,9 +57628,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/09.11.2026г.pdf",
       "notes": "Бруцеллёз — Брянская область | бруцеллез — Брянская область (Жуковский муниципальный округ)",
       "federal_district": "ЦФО",
-      "lat": 53.5423863,
-      "lon": 33.7923599,
-      "geocode_source": "nominatim"
+      "lat": 53.232388532041696,
+      "lon": 34.290323719975554,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2867,
@@ -57766,9 +57748,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/11.11.2026г.pdf",
       "notes": "Бешенство животных — Курская область | Бешенство животных — Курская область (Хомутовский район)",
       "federal_district": "ЦФО",
-      "lat": 51.8755554,
-      "lon": 34.6631707,
-      "geocode_source": "nominatim"
+      "lat": 51.98300979974022,
+      "lon": 35.89664265980973,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2873,
@@ -57786,9 +57768,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/11.11.2026г.pdf",
       "notes": "Бешенство животных — Саратовская область (Аркадакский район) | Бешенство животных — Саратовская область (Калиновский район)",
       "federal_district": "ПФО",
-      "lat": 51.8939515,
-      "lon": 43.6566347,
-      "geocode_source": "nominatim"
+      "lat": 51.59166909893185,
+      "lon": 45.97040100572576,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2874,
@@ -57806,7 +57788,7 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/11.11.2026г.pdf",
       "notes": "Бешенство животных — Тюменская область (Ярковский м.о.) | Бешенство животных — Тюменская область (Ялуторовский м.о.)",
       "federal_district": "УрФО",
-      "lat": 57.01069249227718,
+      "lat": 56.81069249227718,
       "lon": 65.35970193767999,
       "geocode_source": "region_centroid"
     },
@@ -57866,8 +57848,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/11.11.2026г.pdf",
       "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область",
       "federal_district": "ПФО",
-      "lat": 53.128522776374545,
-      "lon": 50.362164157275615,
+      "lat": 53.42852277637454,
+      "lon": 50.31216415727561,
       "geocode_source": "region_centroid"
     },
     {
@@ -57885,10 +57867,7 @@
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/11.11.2026г.pdf",
       "notes": "Бешенство животных — Красноярский край | Бешенство животных — Красноярский край (Нижнеингашский м.о.) | Бешенство животных — Красноярский край",
-      "federal_district": "СФО",
-      "lat": 55.79308369892383,
-      "lon": 92.81091004258067,
-      "geocode_source": "region_centroid"
+      "federal_district": "СФО"
     },
     {
       "id": 2879,
@@ -57986,9 +57965,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/11.11.2026г.pdf",
       "notes": "Бешенство животных — Алтайский край (Ельцовский район)",
       "federal_district": "СФО",
-      "lat": 53.2520536,
-      "lon": 86.2193383,
-      "geocode_source": "nominatim"
+      "lat": 52.7503171240897,
+      "lon": 82.84491649799749,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2884,
@@ -58026,8 +58005,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/11.11.2026г.pdf",
       "notes": "Бруцеллёз — Пензенская область",
       "federal_district": "ПФО",
-      "lat": 52.9358053320559,
-      "lon": 44.2026243094447,
+      "lat": 52.7358053320559,
+      "lon": 45.2026243094447,
       "geocode_source": "region_centroid"
     },
     {
@@ -58186,9 +58165,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/13.11.2026г.pdf",
       "notes": "Бешенство животных — Нижегородская область (Кстовский район)",
       "federal_district": "ПФО",
-      "lat": 56.0860662,
-      "lon": 44.2546749,
-      "geocode_source": "nominatim"
+      "lat": 56.533741910306276,
+      "lon": 44.15099550153414,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2894,
@@ -58205,10 +58184,7 @@
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/13.11.2026г.pdf",
       "notes": "Бешенство животных — Ярославская область (Тутаевский район)",
-      "federal_district": "ЦФО",
-      "lat": 57.682268,
-      "lon": 39.3591829,
-      "geocode_source": "nominatim"
+      "federal_district": "ЦФО"
     },
     {
       "id": 2895,
@@ -58226,9 +58202,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/13.11.2026г.pdf",
       "notes": "бруцеллёз — Ростовская область | бруцеллёз — Ростовская область (Песчанокопский район)",
       "federal_district": "ЮФО",
-      "lat": 46.1703564,
-      "lon": 41.2940725,
-      "geocode_source": "nominatim"
+      "lat": 47.2772166733759,
+      "lon": 39.9839762828422,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2896,
@@ -58286,7 +58262,7 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/16.11.2026г.pdf",
       "notes": "Бешенство животных — Тюменская область | Бешенство животных — Тюменская область (Викуловский м.о.)",
       "federal_district": "УрФО",
-      "lat": 57.001637492412726,
+      "lat": 56.80163749241272,
       "lon": 65.35630518036703,
       "geocode_source": "region_centroid"
     },
@@ -58305,10 +58281,7 @@
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/16.11.2026г.pdf",
       "notes": "Бешенство животных — Красноярский край",
-      "federal_district": "СФО",
-      "lat": 56.014130983947574,
-      "lon": 92.76432724724206,
-      "geocode_source": "region_centroid"
+      "federal_district": "СФО"
     },
     {
       "id": 2900,
@@ -58366,9 +58339,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/16.11.2026г.pdf",
       "notes": "Бешенство животных — Самарская область (Волжский район)",
       "federal_district": "ПФО",
-      "lat": 53.1232606,
-      "lon": 50.4352156,
-      "geocode_source": "nominatim"
+      "lat": 53.78509841833419,
+      "lon": 50.195794964866224,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2903,
@@ -58386,9 +58359,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/16.11.2026г.pdf",
       "notes": "Бешенство животных — Саратовская область (Озинский район)",
       "federal_district": "ПФО",
-      "lat": 51.3671786,
-      "lon": 49.8210861,
-      "geocode_source": "nominatim"
+      "lat": 51.700798120091655,
+      "lon": 46.00812862223734,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2904,
@@ -58446,9 +58419,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Бруцеллёз — Алтайский край | бруцеллёз — Алтайский край (Кулундинский район) | Бруцеллёз — Алтайский край",
       "federal_district": "СФО",
-      "lat": 52.5981406,
-      "lon": 79.0990968,
-      "geocode_source": "nominatim"
+      "lat": 52.27286203929113,
+      "lon": 83.14298639708667,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2907,
@@ -58466,8 +58439,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область",
       "federal_district": "ПФО",
-      "lat": 53.22588846211725,
-      "lon": 50.048087392217745,
+      "lat": 53.525888462117244,
+      "lon": 49.99808739221774,
       "geocode_source": "region_centroid"
     },
     {
@@ -58486,9 +58459,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Бешенство животных — Омская область | Бешенство животных — Омская область (Одесский район)",
       "federal_district": "СФО",
-      "lat": 54.1577953,
-      "lon": 72.8678783,
-      "geocode_source": "nominatim"
+      "lat": 55.12361561230726,
+      "lon": 73.51654686792189,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2909,
@@ -58506,9 +58479,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Бешенство животных — Смоленская область (Смоленский район) | Бешенство животных — Смоленская область (Монастырщинский район)",
       "federal_district": "ЦФО",
-      "lat": 54.8398844,
-      "lon": 31.7194222,
-      "geocode_source": "nominatim"
+      "lat": 54.91833107247381,
+      "lon": 32.184998705443476,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2910,
@@ -58586,9 +58559,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Бешенство животных — Оренбургская область (Бузулукский район)",
       "federal_district": "ПФО",
-      "lat": 52.9201359,
-      "lon": 52.2607258,
-      "geocode_source": "nominatim"
+      "lat": 51.66945558233808,
+      "lon": 54.92016664803983,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2914,
@@ -58606,9 +58579,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Бешенство животных — Алтайский край (Петропавловский район)",
       "federal_district": "СФО",
-      "lat": 52.1055287,
-      "lon": 84.1399107,
-      "geocode_source": "nominatim"
+      "lat": 52.648002514100504,
+      "lon": 83.15510898531,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2915,
@@ -58646,9 +58619,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Лейкоз КРС — Тюменская область (Ярковский муниципальный округ) | Лейкоз КРС — Тюменская область (Казанский муниципальный округ)",
       "federal_district": "УрФО",
-      "lat": 57.6168489,
-      "lon": 67.1766769,
-      "geocode_source": "nominatim"
+      "lat": 56.995231864891934,
+      "lon": 65.26144318565896,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2917,
@@ -58666,8 +58639,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/18.11.2026г.pdf",
       "notes": "Лептоспироз — Свердловская область",
       "federal_district": "УрФО",
-      "lat": 56.99259287156617,
-      "lon": 60.87714079979279,
+      "lat": 58.19259287156617,
+      "lon": 60.27714079979279,
       "geocode_source": "region_centroid"
     },
     {
@@ -58707,7 +58680,7 @@
       "notes": "Бешенство — Амурская область",
       "federal_district": "ДФО",
       "lat": 50.06669937275044,
-      "lon": 127.96290998833629,
+      "lon": 127.46290998833629,
       "geocode_source": "region_centroid"
     },
     {
@@ -58746,8 +58719,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/13.11-19.11.2026.pdf",
       "notes": "Бруцеллёз — Алтайский край",
       "federal_district": "СФО",
-      "lat": 52.7402035839731,
-      "lon": 84.04389277351079,
+      "lat": 52.2402035839731,
+      "lon": 83.04389277351079,
       "geocode_source": "region_centroid"
     },
     {
@@ -58766,8 +58739,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/13.11-19.11.2026.pdf",
       "notes": "Трихинеллёз — Алтайский край",
       "federal_district": "СФО",
-      "lat": 52.70508089739232,
-      "lon": 83.73819828970564,
+      "lat": 52.20508089739232,
+      "lon": 82.73819828970564,
       "geocode_source": "region_centroid"
     },
     {
@@ -58786,8 +58759,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/20.11.2026г.pdf",
       "notes": "Бешенство животных — Самарская область",
       "federal_district": "ПФО",
-      "lat": 53.38086624730602,
-      "lon": 50.321357966766925,
+      "lat": 53.680866247306014,
+      "lon": 50.27135796676692,
       "geocode_source": "region_centroid"
     },
     {
@@ -58826,9 +58799,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/20.11.2026г.pdf",
       "notes": "Лептоспироз КРС — Московская область | лептоспироз — Московская область (Можайский муниципальный округ)",
       "federal_district": "ЦФО",
-      "lat": 55.5235031,
-      "lon": 35.7952294,
-      "geocode_source": "nominatim"
+      "lat": 55.5826228838787,
+      "lon": 37.73077353908593,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2926,
@@ -58866,8 +58839,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/23.11.2026г.pdf",
       "notes": "Лептоспироз КРС — Свердловская область | Лептоспироз — Свердловская область",
       "federal_district": "УрФО",
-      "lat": 56.85290994809047,
-      "lon": 60.82123090718368,
+      "lat": 58.05290994809047,
+      "lon": 60.22123090718368,
       "geocode_source": "region_centroid"
     },
     {
@@ -58887,7 +58860,7 @@
       "notes": "Бешенство — Амурская область | Бешенство животных — Амурская область (Белогорский м.о.)",
       "federal_district": "ДФО",
       "lat": 50.55686238265399,
-      "lon": 128.04004243291743,
+      "lon": 127.54004243291743,
       "geocode_source": "region_centroid"
     },
     {
@@ -58926,9 +58899,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/23.11.2026г.pdf",
       "notes": "Бешенство животных — Воронежская область (Нижнедевицкий район) | Бешенство животных — Воронежская область",
       "federal_district": "ЦФО",
-      "lat": 51.4663379,
-      "lon": 38.4601162,
-      "geocode_source": "nominatim"
+      "lat": 51.83780572524164,
+      "lon": 39.40974017194608,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2931,
@@ -58946,9 +58919,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/23.11.2026г.pdf",
       "notes": "Лейкоз КРС — Ростовская область | Лейкоз КРС — Ростовская область (Зерноградский район)",
       "federal_district": "ЮФО",
-      "lat": 46.7908925,
-      "lon": 40.4948732,
-      "geocode_source": "nominatim"
+      "lat": 47.13668718935409,
+      "lon": 39.64524676410577,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2932,
@@ -58965,10 +58938,7 @@
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/23.11.2026г.pdf",
       "notes": "Бешенство животных — Красноярский край (Ирбейский район)",
-      "federal_district": "СФО",
-      "lat": 56.18451997794539,
-      "lon": 92.6125758110955,
-      "geocode_source": "region_centroid"
+      "federal_district": "СФО"
     },
     {
       "id": 2933,
@@ -59006,9 +58976,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/23.11.2026г.pdf",
       "notes": "Бешенство животных — Омская область (Омский район)",
       "federal_district": "СФО",
-      "lat": 55.0082887,
-      "lon": 73.6712472,
-      "geocode_source": "nominatim"
+      "lat": 54.92733979981571,
+      "lon": 73.50598827839303,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2935,
@@ -59046,9 +59016,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/23.11.2026г.pdf",
       "notes": "Лептоспироз КРС — Алтайский край | лептоспироз — Алтайский край (Кытмановский район)",
       "federal_district": "СФО",
-      "lat": 53.4901958,
-      "lon": 85.3230362,
-      "geocode_source": "nominatim"
+      "lat": 52.55810678693667,
+      "lon": 82.94719048486891,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2937,
@@ -59106,7 +59076,7 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/25.11.2026г.pdf",
       "notes": "Бешенство животных — Тюменская область (Ялуторовский м.о.) | Бешенство животных — Тюменская область (Абатский м.о.)",
       "federal_district": "УрФО",
-      "lat": 57.45288704298911,
+      "lat": 57.25288704298911,
       "lon": 65.55562709042967,
       "geocode_source": "region_centroid"
     },
@@ -59146,8 +59116,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/25.11.2026г.pdf",
       "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область",
       "federal_district": "ПФО",
-      "lat": 53.16670573465326,
-      "lon": 50.197845898421775,
+      "lat": 53.46670573465326,
+      "lon": 50.14784589842177,
       "geocode_source": "region_centroid"
     },
     {
@@ -59166,9 +59136,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/25.11.2026г.pdf",
       "notes": "Лейкоз КРС — Свердловская область (Талицкий район) | Лейкоз КРС — Свердловская область",
       "federal_district": "УрФО",
-      "lat": 57.1013796,
-      "lon": 64.1798316,
-      "geocode_source": "nominatim"
+      "lat": 58.077602799538894,
+      "lon": 59.89968675765521,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2943,
@@ -59186,9 +59156,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/25.11.2026г.pdf",
       "notes": "Бешенство животных — Курская область (Хомутовский район) | Бешенство животных — Курская область (Горшеченский район)",
       "federal_district": "ЦФО",
-      "lat": 51.8755554,
-      "lon": 34.6631707,
-      "geocode_source": "nominatim"
+      "lat": 51.98337810607699,
+      "lon": 36.25627492677705,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2944,
@@ -59226,9 +59196,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/25.11.2026г.pdf",
       "notes": "Бешенство животных — Алтайский край (Бийский район)",
       "federal_district": "СФО",
-      "lat": 52.604579,
-      "lon": 85.5604112,
-      "geocode_source": "nominatim"
+      "lat": 52.645642259612494,
+      "lon": 82.88319884178044,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2946,
@@ -59306,8 +59276,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/20.11-26.11.2026.pdf",
       "notes": "Бешенство животных — Алтайский край",
       "federal_district": "СФО",
-      "lat": 53.16109444546876,
-      "lon": 83.91809368489506,
+      "lat": 52.66109444546876,
+      "lon": 82.91809368489506,
       "geocode_source": "region_centroid"
     },
     {
@@ -59346,8 +59316,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/20.11-26.11.2026.pdf",
       "notes": "Лейкоз КРС — Свердловская область",
       "federal_district": "УрФО",
-      "lat": 56.94551613233622,
-      "lon": 60.73735778441282,
+      "lat": 58.145516132336226,
+      "lon": 60.13735778441282,
       "geocode_source": "region_centroid"
     },
     {
@@ -59407,7 +59377,7 @@
       "notes": "Бешенство животных — Амурская область",
       "federal_district": "ДФО",
       "lat": 50.546094768996305,
-      "lon": 128.0693275395901,
+      "lon": 127.56932753959008,
       "geocode_source": "region_centroid"
     },
     {
@@ -59446,9 +59416,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/27.11.2026г.pdf",
       "notes": "Бешенство животных — Курская область (Льговский район)",
       "federal_district": "ЦФО",
-      "lat": 51.6197744,
-      "lon": 35.1328835,
-      "geocode_source": "nominatim"
+      "lat": 51.7849714419318,
+      "lon": 36.04165370820267,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2957,
@@ -59486,9 +59456,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/27.11.2026г.pdf",
       "notes": "Бешенство животных — Оренбургская область (Переволоцкий район)",
       "federal_district": "ПФО",
-      "lat": 52.0046809,
-      "lon": 54.3115015,
-      "geocode_source": "nominatim"
+      "lat": 52.05594271586023,
+      "lon": 55.23581838356376,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2959,
@@ -59506,9 +59476,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/27.11.2026г.pdf",
       "notes": "Бешенство животных — Самарская область (Красноярский район)",
       "federal_district": "ПФО",
-      "lat": 53.5720512,
-      "lon": 50.3653105,
-      "geocode_source": "nominatim"
+      "lat": 53.631358818655464,
+      "lon": 49.85824038103287,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2960,
@@ -59586,9 +59556,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.11.2026г.pdf",
       "notes": "Бешенство животных — Воронежская область (Грибановский район)",
       "federal_district": "ЦФО",
-      "lat": 51.4879211,
-      "lon": 41.4836272,
-      "geocode_source": "nominatim"
+      "lat": 51.803404595557986,
+      "lon": 39.38787561179872,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2964,
@@ -59606,8 +59576,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.11.2026г.pdf",
       "notes": "Бешенство животных — Кемеровская область (Топкинский м.о.)",
       "federal_district": "СФО",
-      "lat": 54.797888660323025,
-      "lon": 85.7276334617538,
+      "lat": 55.09788866032302,
+      "lon": 86.7276334617538,
       "geocode_source": "region_centroid"
     },
     {
@@ -59646,9 +59616,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.11.2026г.pdf",
       "notes": "Бешенство животных — Омская область (Горьковский район)",
       "federal_district": "СФО",
-      "lat": 55.4668104,
-      "lon": 73.9319575,
-      "geocode_source": "nominatim"
+      "lat": 55.057972053913446,
+      "lon": 73.26796510314243,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2967,
@@ -59666,9 +59636,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.11.2026г.pdf",
       "notes": "Бруцеллёз — Брянская область | бруцеллез — Брянская область (Жуковский муниципальный округ)",
       "federal_district": "ЦФО",
-      "lat": 53.5423863,
-      "lon": 33.7923599,
-      "geocode_source": "nominatim"
+      "lat": 53.40513366198078,
+      "lon": 34.66969836428377,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2968,
@@ -59702,10 +59672,7 @@
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/30.11.2026г.pdf",
       "notes": "Лейкоз КРС — Приморский край",
-      "federal_district": "ДФО",
-      "lat": 44.27181075445494,
-      "lon": 132.159452065426,
-      "geocode_source": "region_centroid"
+      "federal_district": "ДФО"
     },
     {
       "id": 2970,
@@ -59763,8 +59730,8 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область",
       "federal_district": "ПФО",
-      "lat": 53.389232809291684,
-      "lon": 49.951912594152816,
+      "lat": 53.68923280929168,
+      "lon": 49.90191259415281,
       "geocode_source": "region_centroid"
     },
     {
@@ -59783,9 +59750,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Лейкоз КРС — Иркутская область | Лейкоз КРС — Иркутская область (Тулунский район)",
       "federal_district": "СФО",
-      "lat": 54.1595452,
-      "lon": 100.1636348,
-      "geocode_source": "nominatim"
+      "lat": 52.468535134631956,
+      "lon": 104.4022399367384,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2974,
@@ -59803,9 +59770,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Лейкоз КРС — Тюменская область (Заводоуковский муниципальный округ) | Лейкоз КРС — Тюменская область (Голышмановский муниципальный округ) | Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область",
       "federal_district": "УрФО",
-      "lat": 56.5644037,
-      "lon": 66.7474969,
-      "geocode_source": "nominatim"
+      "lat": 56.722076883271065,
+      "lon": 65.66377789274243,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2975,
@@ -59823,9 +59790,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Лептоспироз КРС — Свердловская область | Лептоспироз КРС — Свердловская область | Лептоспироз КРС — Свердловская область | лептоспироз — Свердловская область (Ирбитский район)",
       "federal_district": "УрФО",
-      "lat": 57.586242,
-      "lon": 62.6591979,
-      "geocode_source": "nominatim"
+      "lat": 58.09907730253866,
+      "lon": 60.037629361588856,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2976,
@@ -59843,9 +59810,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Бешенство животных — Саратовская область | Бешенство животных — Саратовская область (Карабулакский район) | Бешенство животных — Саратовская область (Озинский район)",
       "federal_district": "ПФО",
-      "lat": 52.2733421,
-      "lon": 46.4226247,
-      "geocode_source": "nominatim"
+      "lat": 51.38635880185862,
+      "lon": 45.97465955805293,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2977,
@@ -59863,9 +59830,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Лейкоз КРС — Калужская область | Лейкоз КРС — Калужская область (Бабынинский муниципальный округ)",
       "federal_district": "ЦФО",
-      "lat": 54.4017825,
-      "lon": 35.7914785,
-      "geocode_source": "nominatim"
+      "lat": 54.48061578264301,
+      "lon": 36.28169412324148,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2978,
@@ -59882,10 +59849,7 @@
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Бешенство животных — Красноярский край (Курагинский м.о.)",
-      "federal_district": "СФО",
-      "lat": 56.04238562129441,
-      "lon": 92.68513289091938,
-      "geocode_source": "region_centroid"
+      "federal_district": "СФО"
     },
     {
       "id": 2979,
@@ -59923,32 +59887,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
       "notes": "Бешенство — Пензенская область",
       "federal_district": "ПФО",
-      "lat": 53.21217471715734,
-      "lon": 44.061664956210244,
+      "lat": 53.012174717157336,
+      "lon": 45.061664956210244,
       "geocode_source": "region_centroid"
     },
     {
       "id": 2981,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Нижегородская область",
-      "region_geo": "Nizhegorod",
-      "date": "2026-12-03",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/27.11-03.12.2026.pdf",
-      "notes": "Бешенство животных — Нижегородская область",
-      "federal_district": "ПФО",
-      "lat": 56.387647070534086,
-      "lon": 44.06097335287105,
-      "geocode_source": "region_centroid"
-    },
-    {
-      "id": 2982,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -59963,12 +59907,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/27.11-03.12.2026.pdf",
       "notes": "Бруцеллёз — Волгоградская область",
       "federal_district": "ЮФО",
-      "lat": 48.84364555888787,
-      "lon": 44.405537033867525,
+      "lat": 48.79554707053409,
+      "lon": 44.57787335287105,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2983,
+      "id": 2982,
       "disease_key": "lepto",
       "disease": "Лептоспироз",
       "disease_group": "Multi-species",
@@ -59983,12 +59927,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/04.12.2026г.pdf",
       "notes": "Лептоспироз КРС — Свердловская область | Лептоспироз КРС — Свердловская область | Лептоспироз КРС — Свердловская область",
       "federal_district": "УрФО",
-      "lat": 56.71134559605716,
-      "lon": 60.52152027467514,
+      "lat": 58.13574555888787,
+      "lon": 59.888637033867525,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2984,
+      "id": 2983,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60003,12 +59947,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/04.12.2026г.pdf",
       "notes": "Бешенство животных — Тамбовская область | Бешенство животных — Тамбовская область",
       "federal_district": "ЦФО",
-      "lat": 52.48541390112926,
-      "lon": 41.607573773279285,
+      "lat": 52.63254559605716,
+      "lon": 41.37382027467514,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2985,
+      "id": 2984,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60023,12 +59967,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/04.12.2026г.pdf",
       "notes": "Бешенство животных — Алтайский край (Первомайский район)",
       "federal_district": "СФО",
-      "lat": 53.4240375,
-      "lon": 84.1669867,
-      "geocode_source": "nominatim"
+      "lat": 52.26421390112926,
+      "lon": 83.15527377327929,
+      "geocode_source": "region_centroid"
     },
     {
-      "id": 2986,
+      "id": 2985,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60043,12 +59987,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/04.12.2026г.pdf",
       "notes": "Бешенство животных — Самарская область (Богатовский район)",
       "federal_district": "ПФО",
-      "lat": 53.0600642,
-      "lon": 51.2963652,
-      "geocode_source": "nominatim"
+      "lat": 53.79192745644214,
+      "lon": 50.06090728703206,
+      "geocode_source": "region_centroid"
     },
     {
-      "id": 2987,
+      "id": 2986,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -60063,12 +60007,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/04.12.2026г.pdf",
       "notes": "Лейкоз КРС — Воронежская область",
       "federal_district": "ЦФО",
-      "lat": 51.374782019845156,
-      "lon": 39.19447534415203,
+      "lat": 51.4177407242871,
+      "lon": 39.31313806859192,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2988,
+      "id": 2987,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60083,52 +60027,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/04.12.2026г.pdf",
       "notes": "Бешенство — Амурская область",
       "federal_district": "ДФО",
-      "lat": 50.40507907857384,
-      "lon": 127.74380610636595,
+      "lat": 50.01398201984515,
+      "lon": 127.49417534415203,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2989,
-      "disease_key": "brucellosis",
-      "disease": "Бруцеллёз",
-      "disease_group": "Ruminant",
-      "region": "Брянская область",
-      "region_geo": "Bryansk",
-      "date": "2026-12-07",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
-      "notes": "Бруцеллёз — Брянская область | Бруцеллёз — Брянская область",
-      "federal_district": "ЦФО",
-      "lat": 53.47191254773126,
-      "lon": 34.39145094822419,
-      "geocode_source": "region_centroid"
-    },
-    {
-      "id": 2990,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Пермский край",
-      "region_geo": "Perm'",
-      "date": "2026-12-07",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
-      "notes": "Бешенство животных — Пермский край (Кунгурский м.о.) | Бешенство животных — Пермский край (Суксунский м.о.) | Бешенство животных — Пермский край",
-      "federal_district": "ПФО",
-      "lat": 57.741872666621205,
-      "lon": 56.14680358021509,
-      "geocode_source": "region_centroid"
-    },
-    {
-      "id": 2991,
+      "id": 2988,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -60143,32 +60047,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область (Ярковский муниципальный округ) | Лейкоз КРС — Тюменская область",
       "federal_district": "УрФО",
-      "lat": 57.6168489,
-      "lon": 67.1766769,
-      "geocode_source": "nominatim"
-    },
-    {
-      "id": 2992,
-      "disease_key": "leukosis",
-      "disease": "Лейкоз КРС",
-      "disease_group": "Ruminant",
-      "region": "Самарская область",
-      "region_geo": "Samara",
-      "date": "2026-12-07",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область",
-      "federal_district": "ПФО",
-      "lat": 53.34960157127763,
-      "lon": 50.20381280931984,
+      "lat": 57.105079078573844,
+      "lon": 65.24380610636595,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2993,
+      "id": 2989,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -60183,12 +60067,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "Бруцеллёз — Оренбургская область | Бруцеллёз — Оренбургская область",
       "federal_district": "ПФО",
-      "lat": 52.016711426523344,
-      "lon": 55.3029335263281,
+      "lat": 52.029212547731255,
+      "lon": 55.119750948224194,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2994,
+      "id": 2990,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -60203,12 +60087,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "бруцеллёз — Самарская область | бруцеллёз — Самарская область",
       "federal_district": "ПФО",
-      "lat": 53.24469084326081,
-      "lon": 50.09056662086502,
+      "lat": 53.241872666621205,
+      "lon": 50.29680358021509,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2995,
+      "id": 2991,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60223,12 +60107,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "Бешенство животных — Омская область (Тевризский район)",
       "federal_district": "СФО",
-      "lat": 57.7071351,
-      "lon": 72.7667435,
-      "geocode_source": "nominatim"
+      "lat": 55.04500523597064,
+      "lon": 73.26055999401216,
+      "geocode_source": "region_centroid"
     },
     {
-      "id": 2996,
+      "id": 2992,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60243,12 +60127,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "Бешенство животных — Смоленская область",
       "federal_district": "ЦФО",
-      "lat": 55.05103658772979,
-      "lon": 31.745794196237235,
+      "lat": 54.93220157127763,
+      "lon": 32.00311280931984,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2997,
+      "id": 2993,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60263,32 +60147,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "Бешенство животных — Челябинская область",
       "federal_district": "УрФО",
-      "lat": 54.72829597713604,
-      "lon": 61.236455099493924,
+      "lat": 55.21671142652335,
+      "lon": 61.602933526328094,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 2998,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Белгородская область",
-      "region_geo": "Belgorod",
-      "date": "2026-12-07",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
-      "notes": "Бешенство животных — Белгородская область (Новооскольский м.о.)",
-      "federal_district": "ЦФО",
-      "lat": 50.539319811768394,
-      "lon": 36.818747060637314,
-      "geocode_source": "region_centroid"
-    },
-    {
-      "id": 2999,
+      "id": 2994,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -60303,12 +60167,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "Бешенство животных — Московская область",
       "federal_district": "ЦФО",
-      "lat": 55.60546546414048,
-      "lon": 37.36571489419633,
+      "lat": 55.54469084326081,
+      "lon": 37.390566620865016,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 3000,
+      "id": 2995,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -60323,12 +60187,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "бруцеллёз — Владимирская область | бруцеллез — Владимирская область",
       "federal_district": "ЦФО",
-      "lat": 56.212425876862675,
-      "lon": 40.2835660061507,
+      "lat": 56.03730724351838,
+      "lon": 40.17155155429328,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 3001,
+      "id": 2996,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -60343,32 +60207,12 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "Лейкоз КРС — Омская область (Тевризский район)",
       "federal_district": "СФО",
-      "lat": 57.7071351,
-      "lon": 72.7667435,
-      "geocode_source": "nominatim"
-    },
-    {
-      "id": 3002,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Воронежская область",
-      "region_geo": "Voronezh",
-      "date": "2026-12-07",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
-      "notes": "Бешенство — Воронежская область",
-      "federal_district": "ЦФО",
-      "lat": 51.47865987053494,
-      "lon": 39.280385494406616,
+      "lat": 55.26843658772979,
+      "lon": 73.04649419623723,
       "geocode_source": "region_centroid"
     },
     {
-      "id": 3003,
+      "id": 2997,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -60383,8 +60227,268 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
       "notes": "бруцеллез — Краснодарский край",
       "federal_district": "ЮФО",
-      "lat": 45.05702778017384,
-      "lon": 39.11419844949275,
+      "lat": 44.75179597713604,
+      "lon": 38.813355099493926,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 2998,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Нижегородская область",
+      "region_geo": "Nizhegorod",
+      "date": "2026-12-09",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бешенство животных — Нижегородская область | Бешенство животных — Нижегородская область",
+      "federal_district": "ПФО",
+      "lat": 56.23841981176839,
+      "lon": 44.23044706063732,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 2999,
+      "disease_key": "brucellosis",
+      "disease": "Бруцеллёз",
+      "disease_group": "Ruminant",
+      "region": "Брянская область",
+      "region_geo": "Bryansk",
+      "date": "2026-12-09",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бруцеллёз — Брянская область | бруцеллёз — Брянская область | Бруцеллёз — Брянская область | Бруцеллёз — Брянская область",
+      "federal_district": "ЦФО",
+      "lat": 53.34816546414048,
+      "lon": 34.23741489419633,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3000,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Пермский край",
+      "region_geo": "Perm'",
+      "date": "2026-12-09",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бешенство животных — Пермский край (Кишертский м.о.) | Бешенство животных — Пермский край (Кунгурский м.о.) | Бешенство животных — Пермский край (Суксунский м.о.) | Бешенство животных — Пермский край",
+      "federal_district": "ПФО",
+      "lat": 58.08332587686267,
+      "lon": 55.8873660061507,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3001,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Самарская область",
+      "region_geo": "Samara",
+      "date": "2026-12-09",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область",
+      "federal_district": "ПФО",
+      "lat": 53.37482424094821,
+      "lon": 50.11647249078359,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3002,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Белгородская область",
+      "region_geo": "Belgorod",
+      "date": "2026-12-09",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бешенство — Белгородская область | Бешенство животных — Белгородская область (Новооскольский м.о.)",
+      "federal_district": "ЦФО",
+      "lat": 50.41875987053494,
+      "lon": 36.668385494406614,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3003,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Воронежская область",
+      "region_geo": "Voronezh",
+      "date": "2026-12-09",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бешенство животных — Воронежская область | Бешенство — Воронежская область",
+      "federal_district": "ЦФО",
+      "lat": 51.69432778017384,
+      "lon": 39.337598449492745,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3004,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Саратовская область",
+      "region_geo": "Saratov",
+      "date": "2026-12-09",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бешенство животных — Саратовская область (Балашовский район)",
+      "federal_district": "ПФО",
+      "lat": 51.49679035909111,
+      "lon": 45.82388243541577,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3005,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Тюменская область",
+      "region_geo": "Tyumen'",
+      "date": "2026-12-09",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бешенство животных — Тюменская область (Казанский м.о.) | Бешенство животных — Тюменская область (Абатский м.о.)",
+      "federal_district": "УрФО",
+      "lat": 57.137228375948325,
+      "lon": 65.68795148013973,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3006,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Курская область",
+      "region_geo": "Kursk",
+      "date": "2026-12-09",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бешенство животных — Курская область (Дмитриевский район)",
+      "federal_district": "ЦФО",
+      "lat": 51.86248952060514,
+      "lon": 36.31602643857012,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3007,
+      "disease_key": "brucellosis",
+      "disease": "Бруцеллёз",
+      "disease_group": "Ruminant",
+      "region": "Алтайский край",
+      "region_geo": "Altay",
+      "date": "2026-12-09",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Бруцеллёз — Алтайский край | Бруцеллёз — Алтайский край",
+      "federal_district": "СФО",
+      "lat": 52.60109850769328,
+      "lon": 82.92685508064358,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3008,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Краснодарский край",
+      "region_geo": "Krasnodar",
+      "date": "2026-12-09",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Краснодарский край",
+      "federal_district": "ЮФО",
+      "lat": 44.880650158975456,
+      "lon": 38.69104016854333,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3009,
+      "disease_key": "other",
+      "disease": "Прочее",
+      "disease_group": "Multi-species",
+      "region": "Хабаровский край",
+      "region_geo": "Khabarovsk",
+      "date": "2026-12-09",
+      "species": "Other",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "иал — Хабаровский край",
+      "federal_district": "ДФО",
+      "lat": 48.47697465528544,
+      "lon": 135.30448410362334,
+      "geocode_source": "region_centroid"
+    },
+    {
+      "id": 3010,
+      "disease_key": "lepto",
+      "disease": "Лептоспироз",
+      "disease_group": "Multi-species",
+      "region": "Краснодарский край",
+      "region_geo": "Krasnodar",
+      "date": "2026-12-09",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
+      "notes": "Лептоспироз КРС — Краснодарский край",
+      "federal_district": "ЮФО",
+      "lat": 45.111414921309894,
+      "lon": 39.011109422891,
       "geocode_source": "region_centroid"
     }
   ]

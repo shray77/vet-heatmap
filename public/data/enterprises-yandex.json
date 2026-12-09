@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sources": [
     "yandex"
   ],
@@ -213,10 +213,11 @@
       "type": "feed_mill",
       "lat": 59.724137,
       "lon": 30.078689,
-      "address": "Россия, Красное Село, Кингисеппское ш., 50К",
+      "address": "Красное Село, Кингисеппское ш., 50К",
       "city": "Санкт-Петербург",
       "rubric": "Комбикорма и кормовые добавки",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agrokorm/29760158000/"
     },
     {
       "id": "yandex-241663402072",
