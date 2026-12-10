@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sources": [
     "yandex"
   ],
-  "total": 544,
+  "total": 545,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -2668,6 +2668,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/td_ekoprod/1155156162/"
+    },
+    {
+      "id": "yandex-148180256544",
+      "name": "Элеватор",
+      "type": "feed_mill",
+      "lat": 50.57526,
+      "lon": 36.544769,
+      "address": "Россия, Белгород, Восточная ул., 71, корп. 5",
+      "city": "Белгород",
+      "rubric": "IT-компания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/elevator/148180256544/"
     },
     {
       "id": "yandex-1118468018",
