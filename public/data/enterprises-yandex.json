@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 545,
+  "total": 547,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -40,6 +40,18 @@
       "rubric": "Аграрная инфраструктура",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/zhivotnovodcheskiy_kompleks/134126121008/"
+    },
+    {
+      "id": "yandex-1163168216",
+      "name": "Омскплем",
+      "type": "cattle_farm",
+      "lat": 55.051953,
+      "lon": 73.5162,
+      "address": "Омск, микрорайон Загородный, 52",
+      "city": "Омск",
+      "rubric": "Добавить фото или видео",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/omskplem/1163168216/"
     },
     {
       "id": "yandex-1111942529",
@@ -2766,6 +2778,18 @@
       "org_href": "https://yandex.ru/maps/org/agromiks/202158267749/"
     },
     {
+      "id": "yandex-1170523751",
+      "name": "Агроснаб Плюс",
+      "type": "meat_plant",
+      "lat": 54.948556,
+      "lon": 73.290059,
+      "address": "Омск, ул. 22 Декабря, 86, корп. 1",
+      "city": "Омск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agrosnab_plyus/1170523751/"
+    },
+    {
       "id": "yandex-76253470770",
       "name": "Агрояр",
       "type": "meat_plant",
@@ -3783,9 +3807,9 @@
       "type": "meat_plant",
       "lat": 57.129954,
       "lon": 65.550561,
-      "address": "Тюмень, Молодёжная ул., 80, стр. 4",
+      "address": "Тюмень, Молодёжная ул., 80, стр. 4, склад 3/26",
       "city": "Тюмень",
-      "rubric": "6",
+      "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/optovo_roznichnaya_kompaniya_region_khalyal/1401140706/"
     },
@@ -4181,18 +4205,6 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kompaniya_rusmit_svinokompleks/225654329932/"
-    },
-    {
-      "id": "yandex-1163168216",
-      "name": "Омскплем",
-      "type": "pig_farm",
-      "lat": 55.051953,
-      "lon": 73.5162,
-      "address": "Омск, микрорайон Загородный, 52",
-      "city": "Омск",
-      "rubric": "Добавить фото или видео",
-      "source": "yandex",
-      "org_href": "https://yandex.ru/maps/org/omskplem/1163168216/"
     },
     {
       "id": "yandex-41895709038",
@@ -4671,6 +4683,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/azovskij_brojler/148282620712/"
+    },
+    {
+      "id": "yandex-78826306050",
+      "name": "Азовский бройлер",
+      "type": "poultry_farm",
+      "lat": 54.962161,
+      "lon": 73.445147,
+      "address": "Омск, посёлок Кордный, 1-я Шинная ул., 46",
+      "city": "Омск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/azovskij_brojler/78826306050/"
     },
     {
       "id": "yandex-27313313493",
@@ -5505,7 +5529,7 @@
       "lon": 131.947971,
       "address": "Владивосток, ул. Приходько, 31",
       "city": "Владивосток",
-      "rubric": "Яйцо и мясо птицы",
+      "rubric": "11",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/prioskolye/1237215883/"
     },
