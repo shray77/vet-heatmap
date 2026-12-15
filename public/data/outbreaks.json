@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "sources": [
     "wahis",
     "fsvps"
@@ -59506,9 +59506,9 @@
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/11/27.11.2026г.pdf",
       "notes": "Бешенство животных — Самарская область (Красноярский район)",
       "federal_district": "ПФО",
-      "lat": 53.5720512,
-      "lon": 50.3653105,
-      "geocode_source": "nominatim"
+      "lat": 53.33135881865547,
+      "lon": 49.908240381032876,
+      "geocode_source": "region_centroid"
     },
     {
       "id": 2960,

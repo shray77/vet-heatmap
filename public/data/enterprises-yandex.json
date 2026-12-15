@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "sources": [
     "yandex"
   ],
-  "total": 547,
+  "total": 558,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -206,6 +206,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/avtodizelmash/1060110638/"
+    },
+    {
+      "id": "yandex-62559821255",
+      "name": "Автомат по продаже корма для белок",
+      "type": "feed_mill",
+      "lat": 54.719092,
+      "lon": 55.95278,
+      "address": "Республика Башкортостан, городской округ Уфа, Кировский район, сад культуры и отдыха имени С.Т. Аксакова",
+      "city": "Уфа",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/avtomat_po_prodazhe_korma_dlya_belok/62559821255/"
     },
     {
       "id": "yandex-29760158000",
@@ -732,6 +744,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/dialog_agro_2/77749852219/"
+    },
+    {
+      "id": "yandex-80917150081",
+      "name": "ДоброКорм",
+      "type": "feed_mill",
+      "lat": 51.605661,
+      "lon": 39.255704,
+      "address": "Воронеж, ул. Дубровина, 13",
+      "city": "Воронеж",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/dobrokorm/80917150081/"
     },
     {
       "id": "yandex-91183685016",
@@ -1368,6 +1392,18 @@
       "org_href": "https://yandex.ru/maps/org/kombikorma/19462956541/"
     },
     {
+      "id": "yandex-1737029314",
+      "name": "Комбикорма",
+      "type": "feed_mill",
+      "lat": 54.707996,
+      "lon": 56.004847,
+      "address": "Республика Башкортостан, Уфа, жилой район Зелёная Роща",
+      "city": "Уфа",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorma_i_kormovyye_dobavki/1737029314/"
+    },
+    {
       "id": "yandex-160939317132",
       "name": "Комбикорма и добавки для животных",
       "type": "feed_mill",
@@ -1641,6 +1677,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/korma_dlya_pitomtsev/192572083139/"
+    },
+    {
+      "id": "yandex-1005528443",
+      "name": "Корма и рационы",
+      "type": "feed_mill",
+      "lat": 56.269441,
+      "lon": 43.914727,
+      "address": "Нижний Новгород, просп. Ленина, 73, офис 409, этаж 4",
+      "city": "Нижний Новгород",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/korma_i_ratsiony_nn/1005528443/"
     },
     {
       "id": "yandex-128169072828",
@@ -2656,6 +2704,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/chernozemye/2480771920/"
+    },
+    {
+      "id": "yandex-152402905686",
+      "name": "Эволюция Кормления",
+      "type": "feed_mill",
+      "lat": 56.322984,
+      "lon": 43.984382,
+      "address": "Нижний Новгород, Суетинская ул., 1А, этаж 4",
+      "city": "Нижний Новгород",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/evofeed/152402905686/"
     },
     {
       "id": "yandex-1155156162",
@@ -4649,6 +4709,18 @@
       "org_href": "https://yandex.ru/maps/org/yaratelle/173525305041/"
     },
     {
+      "id": "yandex-39523413954",
+      "name": "Автомат по продаже корма для птиц",
+      "type": "poultry_farm",
+      "lat": 54.719612,
+      "lon": 55.963021,
+      "address": "Республика Башкортостан, Уфа, Новомостовая улица",
+      "city": "Уфа",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/avtomat_po_prodazhe_korma_dlya_ptits/39523413954/"
+    },
+    {
       "id": "yandex-234096939434",
       "name": "Агросила Птицефабрика Пермская",
       "type": "poultry_farm",
@@ -4697,6 +4769,18 @@
       "org_href": "https://yandex.ru/maps/org/azovskij_brojler/78826306050/"
     },
     {
+      "id": "yandex-147725529441",
+      "name": "Азовский бройлер",
+      "type": "poultry_farm",
+      "lat": 55.020626,
+      "lon": 73.409274,
+      "address": "Омск, посёлок Амурский, ул. Багратиона, 2",
+      "city": "Омск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/azovskij_brojler/147725529441/"
+    },
+    {
       "id": "yandex-27313313493",
       "name": "Аксайская птицефабрика",
       "type": "poultry_farm",
@@ -4731,6 +4815,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/angarskaya_kurochka/157728865472/"
+    },
+    {
+      "id": "yandex-1350945080",
+      "name": "Башкирская Авдонская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 54.675967,
+      "lon": 55.676346,
+      "address": "Республика Башкортостан, Уфимский район, село Авдон",
+      "city": "Уфа",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/bashkirskaya_avdonskaya_ptitsefabrika/1350945080/"
     },
     {
       "id": "yandex-29259683979",
@@ -5402,6 +5498,18 @@
       "source": "yandex"
     },
     {
+      "id": "yandex-1125608472",
+      "name": "Нижегородская инкубаторно-птицеводческая станция",
+      "type": "poultry_farm",
+      "lat": 56.227615,
+      "lon": 43.941784,
+      "address": "Нижний Новгород, Приокский район, жилой район Щербинки, учхоз Щербинки, 78",
+      "city": "Нижний Новгород",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/nizhegorodskaya_inkubatorno_ptitsevodcheskaya_stantsiya/1125608472/"
+    },
+    {
       "id": "yandex-188251058585",
       "name": "Нижнетагильская птицефабрика",
       "type": "poultry_farm",
@@ -5832,6 +5940,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_sverdlovskaya/228223086725/"
+    },
+    {
+      "id": "yandex-1302013797",
+      "name": "Птицефабрика Свердловская",
+      "type": "poultry_farm",
+      "lat": 56.236802,
+      "lon": 44.000497,
+      "address": "Нижний Новгород, ул. Ларина, 15А",
+      "city": "Нижний Новгород",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ptitsefabrika_sverdlovskaya/1302013797/"
     },
     {
       "id": "yandex-55656081495",
@@ -6296,6 +6416,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/utkahouse/5051473093/"
+    },
+    {
+      "id": "yandex-1685290896",
+      "name": "Фамильный стандарт",
+      "type": "poultry_farm",
+      "lat": 54.955686,
+      "lon": 73.280851,
+      "address": "Омск, ул. 22 Декабря, 100, корп. 1",
+      "city": "Омск",
+      "rubric": "Продукты глубокой заморозки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/familny_standart/1685290896/"
     },
     {
       "id": "yandex-144282690105",
