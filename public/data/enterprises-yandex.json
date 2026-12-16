@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "sources": [
     "yandex"
   ],
-  "total": 558,
+  "total": 568,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -87,6 +87,18 @@
       "rubric": "4",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/upnp_i_krs/105950464671/"
+    },
+    {
+      "id": "yandex-218633481611",
+      "name": "Agravis",
+      "type": "feed_mill",
+      "lat": 45.121311,
+      "lon": 38.942857,
+      "address": "Краснодар, микрорайон Сады Калинина, Средняя ул., 17",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/agravis/218633481611/"
     },
     {
       "id": "yandex-98808277966",
@@ -1189,6 +1201,18 @@
       "org_href": "https://yandex.ru/maps/org/kombikorm/37787899041/"
     },
     {
+      "id": "yandex-95733044745",
+      "name": "Комбикорм",
+      "type": "feed_mill",
+      "lat": 45.102705,
+      "lon": 38.930981,
+      "address": "Краснодар, микрорайон Сады Калинина, Средняя ул., 75",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/95733044745/"
+    },
+    {
       "id": "yandex-217331397527",
       "name": "Комбикорм 72",
       "type": "feed_mill",
@@ -1485,6 +1509,30 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kombikorma_i_kormovyye_dobavki/51464033050/"
+    },
+    {
+      "id": "yandex-1233439656",
+      "name": "Комбикорма и кормовые добавки",
+      "type": "feed_mill",
+      "lat": 45.120586,
+      "lon": 39.00157,
+      "address": "Краснодар, Пригородная ул., 5",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/1233439656/"
+    },
+    {
+      "id": "yandex-133981590823",
+      "name": "Комбикорма и кормовые добавки",
+      "type": "feed_mill",
+      "lat": 45.059001,
+      "lon": 39.158129,
+      "address": "посёлок Знаменский, садовое товарищество Рассвет, Цветочная ул., 449",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorma_i_kormovyye_dobavki/133981590823/"
     },
     {
       "id": "yandex-137249674647",
@@ -1965,6 +2013,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/melnitsa/240523364456/"
+    },
+    {
+      "id": "yandex-93981130712",
+      "name": "Минагро-Кубань",
+      "type": "feed_mill",
+      "lat": 45.060587,
+      "lon": 38.968423,
+      "address": "Краснодар, Гаражная ул., 87, стр. 2, этаж 5",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/minagro_kuban/93981130712/"
     },
     {
       "id": "yandex-1045799145",
@@ -2658,6 +2718,18 @@
       "org_href": "https://yandex.ru/maps/org/pk_favorit_agro/1142839551/"
     },
     {
+      "id": "yandex-31709522715",
+      "name": "Фид экспорт",
+      "type": "feed_mill",
+      "lat": 45.069747,
+      "lon": 39.01633,
+      "address": "Краснодар, Российская ул., 252",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/fid_eksport/31709522715/"
+    },
+    {
       "id": "yandex-101458563728",
       "name": "Фидимпорт",
       "type": "feed_mill",
@@ -2704,6 +2776,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/chernozemye/2480771920/"
+    },
+    {
+      "id": "yandex-204324641657",
+      "name": "Шауманн Агри",
+      "type": "feed_mill",
+      "lat": 45.036394,
+      "lon": 38.977738,
+      "address": "Краснодар, Кузнечная ул., 6, помещение 25",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/shaumann_agri/204324641657/"
     },
     {
       "id": "yandex-152402905686",
@@ -2872,6 +2956,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ariant/180807680959/"
+    },
+    {
+      "id": "yandex-1027991076",
+      "name": "База мясопрома",
+      "type": "meat_plant",
+      "lat": 53.363204,
+      "lon": 83.75465,
+      "address": "Барнаул, ул. Матросова, 9В",
+      "city": "Барнаул",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/baza_myasoproma/1027991076/"
     },
     {
       "id": "yandex-235243433737",
@@ -3076,6 +3172,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/rossiysky_kontsern_dubki/46291918301/"
+    },
+    {
+      "id": "yandex-95755619283",
+      "name": "Дымов",
+      "type": "meat_plant",
+      "lat": 56.07308,
+      "lon": 92.946664,
+      "address": "Красноярск, Полигонная ул., 8А/1",
+      "city": "Красноярск",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/dymov/95755619283/"
     },
     {
       "id": "yandex-1318006030",
@@ -5637,7 +5745,7 @@
       "lon": 131.947971,
       "address": "Владивосток, ул. Приходько, 31",
       "city": "Владивосток",
-      "rubric": "11",
+      "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/prioskolye/1237215883/"
     },
@@ -6344,6 +6452,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/tulskaya_indeyka/42704057323/"
+    },
+    {
+      "id": "yandex-199963153781",
+      "name": "Тульская индейка",
+      "type": "poultry_farm",
+      "lat": 54.196488,
+      "lon": 37.602607,
+      "address": "Тула, Красноармейский просп., 11",
+      "city": "Тула",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tulskaya_indeyka/199963153781/"
     },
     {
       "id": "yandex-1182766364",
