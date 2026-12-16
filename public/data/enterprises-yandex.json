@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 568,
+  "total": 569,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -5784,6 +5784,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/prioskolye_k/1020634460/"
+    },
+    {
+      "id": "yandex-133766188995",
+      "name": "Продо Птицефабрика Сибирская",
+      "type": "poultry_farm",
+      "lat": 55.005687,
+      "lon": 73.586054,
+      "address": "посёлок Ростовка, 38",
+      "city": "Омск",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/prodo_ptitsefabrika_sibirskaya/133766188995/"
     },
     {
       "id": "yandex-167935769650",
