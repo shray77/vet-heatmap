@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "sources": [
     "yandex"
   ],
-  "total": 569,
+  "total": 572,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -63,6 +63,18 @@
       "city": "Красноярск",
       "rubric": "Животноводческое хозяйство",
       "source": "yandex"
+    },
+    {
+      "id": "yandex-1258162100",
+      "name": "Тамбовский бекон",
+      "type": "cattle_farm",
+      "lat": 52.71955,
+      "lon": 41.445312,
+      "address": "Тамбов, Базарная ул., 104",
+      "city": "Тамбов",
+      "rubric": "Животноводческое хозяйство",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tambovsky_bekon/1258162100/"
     },
     {
       "id": "yandex-30691773654",
@@ -3793,6 +3805,18 @@
       "org_href": "https://yandex.ru/maps/org/omskiy_myasopererabatyvayushchiy_zavod/214027889122/"
     },
     {
+      "id": "yandex-187947062342",
+      "name": "Орелмясо",
+      "type": "meat_plant",
+      "lat": 52.935269,
+      "lon": 36.052123,
+      "address": "Орёл, Пищевой пер., 14, стр. 1, этаж 2",
+      "city": "Орёл",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/orelmyaso/187947062342/"
+    },
+    {
       "id": "yandex-21402082623",
       "name": "Останкино-Пермь",
       "type": "meat_plant",
@@ -3875,6 +3899,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/povolzhskiy/101051147903/"
+    },
+    {
+      "id": "yandex-117335353121",
+      "name": "Подворье",
+      "type": "meat_plant",
+      "lat": 55.695916,
+      "lon": 37.424902,
+      "address": "Москва, Рябиновая ул., 47, стр. 1",
+      "city": "Москва",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/podvorye/117335353121/"
     },
     {
       "id": "yandex-116536789042",
@@ -4441,7 +4477,7 @@
       "lat": 55.342273,
       "lon": 35.720133,
       "address": "Московская область, Можайский городской округ, сельское поселение Юрловское",
-      "city": "Тула",
+      "city": "Москва",
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/187535263300/"
