@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 572,
+  "total": 576,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -3114,6 +3114,18 @@
       "org_href": "https://yandex.ru/maps/org/gk_kalinka/1015525661/"
     },
     {
+      "id": "yandex-79292858019",
+      "name": "Гобис",
+      "type": "meat_plant",
+      "lat": null,
+      "lon": null,
+      "address": "Красноярск, ул. Айвазовского, 16, стр. 10",
+      "city": "Красноярск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/gobis/79292858019/"
+    },
+    {
       "id": "yandex-62321099258",
       "name": "Гурманыч",
       "type": "meat_plant",
@@ -3515,7 +3527,7 @@
       "lon": 38.946019,
       "address": "Краснодар, Западный внутригородской округ, Кожевенная ул., 36",
       "city": "Краснодар",
-      "rubric": "23",
+      "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasnaya_produktsiya_optom/79720345527/"
     },
@@ -3589,6 +3601,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasnoy_rynok/143691364565/"
+    },
+    {
+      "id": "yandex-212392857269",
+      "name": "Мясной склад",
+      "type": "meat_plant",
+      "lat": 45.032432,
+      "lon": 39.059782,
+      "address": "Краснодар, Уральская ул., 116К",
+      "city": "Краснодар",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/meat_wearhouse/212392857269/"
     },
     {
       "id": "yandex-245654606586",
@@ -4719,6 +4743,18 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinokompleks_prokhorovskiy/107998200170/"
+    },
+    {
+      "id": "yandex-220542275506",
+      "name": "Свинокомплекс Радьковский",
+      "type": "pig_farm",
+      "lat": 51.08698,
+      "lon": 36.935009,
+      "address": "Белгородская область, Прохоровский район",
+      "city": "Белгород",
+      "rubric": "Животноводческое хозяйство",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/svinokompleks_radkovskiy/220542275506/"
     },
     {
       "id": "yandex-186023913351",
@@ -6252,6 +6288,18 @@
       "source": "yandex"
     },
     {
+      "id": "yandex-213449527436",
+      "name": "Равис",
+      "type": "poultry_farm",
+      "lat": 55.298574,
+      "lon": 61.293889,
+      "address": "Челябинская область, Сосновский муниципальный округ, Рощинское сельское поселение",
+      "city": "Челябинск",
+      "rubric": "Птицефабрика",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ravis/213449527436/"
+    },
+    {
       "id": "yandex-229404775679",
       "name": "Ряба Хохольская Птицефабрика",
       "type": "poultry_farm",
@@ -6665,7 +6713,7 @@
       "lon": 61.474804,
       "address": "Челябинская область, Копейск, посёлок Октябрьский",
       "city": "Челябинск",
-      "rubric": "42",
+      "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_chelyabinskaya/1260720923/"
     },
