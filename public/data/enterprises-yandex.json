@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 576,
+  "total": 577,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -3527,7 +3527,7 @@
       "lon": 38.946019,
       "address": "Краснодар, Западный внутригородской округ, Кожевенная ул., 36",
       "city": "Краснодар",
-      "rubric": "Мясная продукция оптом",
+      "rubric": "23",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasnaya_produktsiya_optom/79720345527/"
     },
@@ -4385,6 +4385,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ecomeat/54957118157/"
+    },
+    {
+      "id": "yandex-1087930589",
+      "name": "Эксбико",
+      "type": "meat_plant",
+      "lat": 56.290679,
+      "lon": 43.924742,
+      "address": "Нижний Новгород, ул. Лейтенанта Шмидта, 1Б",
+      "city": "Нижний Новгород",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/eksbiko/1087930589/"
     },
     {
       "id": "yandex-1132648536",
@@ -6713,7 +6725,7 @@
       "lon": 61.474804,
       "address": "Челябинская область, Копейск, посёлок Октябрьский",
       "city": "Челябинск",
-      "rubric": "Животноводческое хозяйство",
+      "rubric": "42",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_chelyabinskaya/1260720923/"
     },
