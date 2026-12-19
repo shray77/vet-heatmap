@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "sources": [
     "yandex"
   ],
-  "total": 577,
+  "total": 583,
   "enterprises": [
     {
       "id": "yandex-45878683269",
@@ -1330,6 +1330,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kombikorm66_rf/238548477898/"
+    },
+    {
+      "id": "yandex-111139065334",
+      "name": "Комбикорм66.рф",
+      "type": "feed_mill",
+      "lat": null,
+      "lon": null,
+      "address": "Верхняя Пышма, ул. Петрова, 39",
+      "city": "Екатеринбург",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm66_rf/111139065334/"
     },
     {
       "id": "yandex-125526201226",
@@ -3520,6 +3532,18 @@
       "org_href": "https://yandex.ru/maps/org/myasnaya_antrekot_lavka/163434786818/"
     },
     {
+      "id": "yandex-1392650803",
+      "name": "Мясная Кухня",
+      "type": "meat_plant",
+      "lat": 55.72928,
+      "lon": 49.121074,
+      "address": "Казань, Тихорецкая ул., 7, корп. 35, склад 3",
+      "city": "Казань",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasnaya_kukhnya/1392650803/"
+    },
+    {
       "id": "yandex-79720345527",
       "name": "Мясная продукция оптом",
       "type": "meat_plant",
@@ -3625,6 +3649,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myaso_kombinat/245654606586/"
+    },
+    {
+      "id": "yandex-76919268768",
+      "name": "Мясо халяль",
+      "type": "meat_plant",
+      "lat": 55.856356,
+      "lon": 37.653344,
+      "address": "Москва, Снежная ул., 27, этаж 1",
+      "city": "Москва",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/meat_halal/76919268768/"
     },
     {
       "id": "yandex-61997941027",
@@ -4513,7 +4549,7 @@
       "lat": 55.342273,
       "lon": 35.720133,
       "address": "Московская область, Можайский городской округ, сельское поселение Юрловское",
-      "city": "Москва",
+      "city": "Тула",
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/187535263300/"
@@ -5069,6 +5105,18 @@
       "org_href": "https://yandex.ru/maps/org/belorechye/88347976823/"
     },
     {
+      "id": "yandex-52516404232",
+      "name": "Белоречье",
+      "type": "poultry_farm",
+      "lat": 52.263679,
+      "lon": 104.304411,
+      "address": "Иркутск, ул. Лыткина, 11/7",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/belorechye/52516404232/"
+    },
+    {
       "id": "yandex-1105566461",
       "name": "Благодатское",
       "type": "poultry_farm",
@@ -5206,9 +5254,9 @@
       "type": "poultry_farm",
       "lat": 55.734349,
       "lon": 37.567644,
-      "address": "Москва, Большой Саввинский пер., 11",
+      "address": "Москва, Большой Саввинский пер., 11, подъезд 3",
       "city": "Москва",
-      "rubric": "9",
+      "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/gap_resurs/1065485281/"
     },
@@ -6408,6 +6456,18 @@
       "org_href": "https://yandex.ru/maps/org/saianskii_broiler/32170286187/"
     },
     {
+      "id": "yandex-40491552566",
+      "name": "Саянский Бройлер",
+      "type": "poultry_farm",
+      "lat": 52.33386,
+      "lon": 104.256442,
+      "address": "Иркутск, ул. Воровского, 17А",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/saianskii_broiler/40491552566/"
+    },
+    {
       "id": "yandex-165483140010",
       "name": "Свердловская птицефабрика",
       "type": "poultry_farm",
@@ -6465,6 +6525,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/sverdlovskaya_ptitsefabrika/152792585144/"
+    },
+    {
+      "id": "yandex-1676502234",
+      "name": "Свердловская птицефабрика",
+      "type": "poultry_farm",
+      "lat": null,
+      "lon": null,
+      "address": "Екатеринбург, Донская ул., 20",
+      "city": "Екатеринбург",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/sverdlovskaya_ptitsefabrika/1676502234/"
     },
     {
       "id": "yandex-179015709498",
