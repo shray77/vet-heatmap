@@ -3,8 +3,20 @@
   "sources": [
     "yandex"
   ],
-  "total": 583,
+  "total": 589,
   "enterprises": [
+    {
+      "id": "yandex-1196965978",
+      "name": "Edelbai",
+      "type": "cattle_farm",
+      "lat": 55.628368,
+      "lon": 37.448366,
+      "address": "д. Дудкино, 54",
+      "city": "Москва",
+      "rubric": "Животноводческое хозяйство",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/edelbai/1196965978/"
+    },
     {
       "id": "yandex-45878683269",
       "name": "Автосервис",
@@ -3246,6 +3258,18 @@
       "org_href": "https://yandex.ru/maps/org/zilantia/94759958621/"
     },
     {
+      "id": "yandex-1338120787",
+      "name": "Ингрикем",
+      "type": "meat_plant",
+      "lat": 55.731187,
+      "lon": 37.634838,
+      "address": "Россия, Москва, Валовая ул., 2-4/44с1",
+      "city": "Москва",
+      "rubric": "Оптовая компания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ingrichem/1338120787/"
+    },
+    {
       "id": "yandex-37535136183",
       "name": "Иней",
       "type": "meat_plant",
@@ -4131,7 +4155,7 @@
       "type": "meat_plant",
       "lat": 55.845394,
       "lon": 37.480555,
-      "address": "Ленинградское ш., 64, корп. 3, Москва, этаж 3",
+      "address": "Россия, Москва, Ленинградское ш., 64, корп. 3, этаж 3",
       "city": "Москва",
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
@@ -4531,18 +4555,6 @@
       "org_href": "https://yandex.ru/maps/org/ryazanskiy_svinokompleks/153746669718/"
     },
     {
-      "id": "yandex-38678527159",
-      "name": "Свиноводческий комплекс",
-      "type": "pig_farm",
-      "lat": 53.129567,
-      "lon": 44.475167,
-      "address": "Пензенский район, Ермоловский сельсовет",
-      "city": "Пенза",
-      "rubric": "Добавить фото или видео",
-      "source": "yandex",
-      "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/38678527159/"
-    },
-    {
       "id": "yandex-187535263300",
       "name": "Свиноводческий комплекс (Московская область  Можайский городской округ)",
       "type": "pig_farm",
@@ -4553,6 +4565,30 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/187535263300/"
+    },
+    {
+      "id": "yandex-38678527159",
+      "name": "Свиноводческий комплекс (Пензенский район  Ермоловский сельсовет)",
+      "type": "pig_farm",
+      "lat": 53.129567,
+      "lon": 44.475167,
+      "address": "Пензенский район, Ермоловский сельсовет",
+      "city": "Пенза",
+      "rubric": "Животноводческое хозяйство",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/38678527159/"
+    },
+    {
+      "id": "yandex-196635342177",
+      "name": "Свиноводческий комплекс (Пензенский район  Краснопольский сельсовет)",
+      "type": "pig_farm",
+      "lat": 52.889322,
+      "lon": 44.838868,
+      "address": "Пензенский район, Краснопольский сельсовет",
+      "city": "Пенза",
+      "rubric": "Животноводческое хозяйство",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/196635342177/"
     },
     {
       "id": "yandex-197503318931",
@@ -5115,6 +5151,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/belorechye/52516404232/"
+    },
+    {
+      "id": "yandex-242101135832",
+      "name": "Белоречье",
+      "type": "poultry_farm",
+      "lat": 52.245012,
+      "lon": 104.276411,
+      "address": "Иркутск, ул. Лермонтова, 297А",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ao_belorechenskoye/242101135832/"
     },
     {
       "id": "yandex-1105566461",
@@ -6325,6 +6373,18 @@
       "org_href": "https://yandex.ru/maps/org/ptichiy_dvor/172971850093/"
     },
     {
+      "id": "yandex-54013222818",
+      "name": "Птичий двор в Манушкино",
+      "type": "poultry_farm",
+      "lat": 55.694987,
+      "lon": 37.591207,
+      "address": "Москва, ул. Карьер, 2А, стр. 2, офис 312",
+      "city": "Москва",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ptichiy_dvor_v_manushkino/54013222818/"
+    },
+    {
       "id": "yandex-80683802731",
       "name": "Птичное",
       "type": "poultry_farm",
@@ -6466,6 +6526,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/saianskii_broiler/40491552566/"
+    },
+    {
+      "id": "yandex-91037075208",
+      "name": "Саянский Бройлер",
+      "type": "poultry_farm",
+      "lat": 52.243782,
+      "lon": 104.272342,
+      "address": "Иркутск, ул. Лермонтова, 309",
+      "city": "Иркутск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/saianskii_broiler/91037075208/"
     },
     {
       "id": "yandex-165483140010",
