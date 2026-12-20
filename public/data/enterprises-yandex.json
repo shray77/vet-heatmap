@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sources": [
     "yandex"
   ],
-  "total": 589,
+  "total": 591,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -1653,6 +1653,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kompaniya_po_prodazhe_kombikorma/234573062855/"
+    },
+    {
+      "id": "yandex-226589393651",
+      "name": "Компания по реализации кормов",
+      "type": "feed_mill",
+      "lat": 55.065669,
+      "lon": 61.395385,
+      "address": "Челябинск, Троицкий тракт, 53, стр. 3",
+      "city": "Челябинск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kompaniya_po_realizatsii_kormov/226589393651/"
     },
     {
       "id": "yandex-130229670555",
@@ -3806,6 +3818,18 @@
       "org_href": "https://yandex.ru/maps/org/myasopererabatyvayushchiy_zavod/21078594345/"
     },
     {
+      "id": "yandex-49464440938",
+      "name": "Мясоперерабатывающий завод Парнас",
+      "type": "meat_plant",
+      "lat": 60.079339,
+      "lon": 30.369956,
+      "address": "Санкт-Петербург, 8-й Верхний пер., 4",
+      "city": "Санкт-Петербург",
+      "rubric": "Производственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/parnas/49464440938/"
+    },
+    {
       "id": "yandex-1248058714",
       "name": "Мясоперерабатывающий комбинат Норильский, обособленное подразделение",
       "type": "meat_plant",
@@ -4555,6 +4579,18 @@
       "org_href": "https://yandex.ru/maps/org/ryazanskiy_svinokompleks/153746669718/"
     },
     {
+      "id": "yandex-38678527159",
+      "name": "Свиноводческий комплекс",
+      "type": "pig_farm",
+      "lat": 53.129567,
+      "lon": 44.475167,
+      "address": "Пензенский район, Ермоловский сельсовет",
+      "city": "Пенза",
+      "rubric": "Добавить фото или видео",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/38678527159/"
+    },
+    {
       "id": "yandex-187535263300",
       "name": "Свиноводческий комплекс (Московская область  Можайский городской округ)",
       "type": "pig_farm",
@@ -4565,18 +4601,6 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/187535263300/"
-    },
-    {
-      "id": "yandex-38678527159",
-      "name": "Свиноводческий комплекс (Пензенский район  Ермоловский сельсовет)",
-      "type": "pig_farm",
-      "lat": 53.129567,
-      "lon": 44.475167,
-      "address": "Пензенский район, Ермоловский сельсовет",
-      "city": "Пенза",
-      "rubric": "Животноводческое хозяйство",
-      "source": "yandex",
-      "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/38678527159/"
     },
     {
       "id": "yandex-196635342177",
