@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 591,
+  "total": 592,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -195,6 +195,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/pedigree/133618071601/"
+    },
+    {
+      "id": "yandex-186274513444",
+      "name": "Purina",
+      "type": "feed_mill",
+      "lat": 53.129748,
+      "lon": 45.023877,
+      "address": "Пенза, Центральная ул., 1, лит.З",
+      "city": "Пенза",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/purina/186274513444/"
     },
     {
       "id": "yandex-4251626851",
@@ -3702,12 +3714,13 @@
       "id": "yandex-61997941027",
       "name": "Мясо-полуфабрикаты оптом",
       "type": "meat_plant",
-      "lat": null,
-      "lon": null,
-      "address": "Софийская ул., 6, корп. 6, Санкт-Петербург, ангар 33/5",
+      "lat": 59.885788,
+      "lon": 30.395019,
+      "address": "Санкт-Петербург, Софийская ул., 6, корп. 6, ангар 33/5",
       "city": "Санкт-Петербург",
       "rubric": "Мясная продукция оптом",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myaso_polufabrikaty_optom/61997941027/"
     },
     {
       "id": "yandex-14793855842",
