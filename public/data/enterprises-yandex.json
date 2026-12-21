@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 592,
+  "total": 596,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -1931,6 +1931,18 @@
       "org_href": "https://yandex.ru/maps/org/kurskiy_kombinat_khleboproduktov/1019112626/"
     },
     {
+      "id": "yandex-1103202415",
+      "name": "Лабаз",
+      "type": "feed_mill",
+      "lat": 53.346479,
+      "lon": 83.797743,
+      "address": "Барнаул, Промышленная ул., 104/1",
+      "city": "Барнаул",
+      "rubric": "Пищевое сырьё",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/labaz/1103202415/"
+    },
+    {
       "id": "yandex-1229162811",
       "name": "Лузинские экструдированные корма",
       "type": "feed_mill",
@@ -2634,6 +2646,18 @@
       "org_href": "https://yandex.ru/maps/org/sever_balt/148669133523/"
     },
     {
+      "id": "yandex-1120124713",
+      "name": "Сибирская кормовая компания",
+      "type": "feed_mill",
+      "lat": 53.381255,
+      "lon": 83.750419,
+      "address": "Барнаул, просп. Калинина, 30/5, этаж 3",
+      "city": "Барнаул",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/sibirskaya_kormovaya_kompaniya/1120124713/"
+    },
+    {
       "id": "yandex-172942103070",
       "name": "Сибкомбикорм.рф",
       "type": "feed_mill",
@@ -3258,6 +3282,18 @@
       "org_href": "https://yandex.ru/maps/org/dymov/95755619283/"
     },
     {
+      "id": "yandex-39539946658",
+      "name": "ЗАО Мясоперерабатывающий комплекс Динской",
+      "type": "meat_plant",
+      "lat": 45.237298,
+      "lon": 39.207743,
+      "address": "станица Динская, Крайняя ул., 2",
+      "city": "Краснодар",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/zao_myasopererabatyvayushchiy_kompleks_dinskoy/39539946658/"
+    },
+    {
       "id": "yandex-1318006030",
       "name": "Заречное",
       "type": "meat_plant",
@@ -3599,7 +3635,7 @@
       "lon": 38.946019,
       "address": "Краснодар, Западный внутригородской округ, Кожевенная ул., 36",
       "city": "Краснодар",
-      "rubric": "23",
+      "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasnaya_produktsiya_optom/79720345527/"
     },
@@ -3865,6 +3901,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/tosnensky_myasopererabatyvayushchy_kombinat/1689998808/"
+    },
+    {
+      "id": "yandex-111008239758",
+      "name": "Мясопродукты",
+      "type": "meat_plant",
+      "lat": 56.882722,
+      "lon": 60.548732,
+      "address": "Екатеринбург, Никольский пер., 1",
+      "city": "Екатеринбург",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasoprodukty/111008239758/"
     },
     {
       "id": "yandex-1193755130",
@@ -4743,7 +4791,7 @@
       "lon": 40.268568,
       "address": "Воронежская область, Павловский район, Петровское сельское поселение",
       "city": "Воронеж",
-      "rubric": "1",
+      "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinokompleks_agroeko/133448175730/"
     },
@@ -4921,7 +4969,7 @@
       "lon": 37.311076,
       "address": "Краснодарский край, городской округ Анапа, Джигинский сельский округ",
       "city": "Краснодар",
-      "rubric": "8",
+      "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinoferma/159528581100/"
     },
