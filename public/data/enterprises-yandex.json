@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 596,
+  "total": 600,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -4389,6 +4389,18 @@
       "org_href": "https://yandex.ru/maps/org/agro_belogorye/39467488211/"
     },
     {
+      "id": "yandex-21990275413",
+      "name": "Торговый дом ИстраПродукт",
+      "type": "meat_plant",
+      "lat": 45.104232,
+      "lon": 38.919563,
+      "address": "Краснодар, жилая зона Отделение № 1 ОПХ КНИИСХ, 35",
+      "city": "Краснодар",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/istraproduct_td/21990275413/"
+    },
+    {
       "id": "yandex-1028299797",
       "name": "Тульский мясокомбинат",
       "type": "meat_plant",
@@ -4542,6 +4554,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/eksbiko/1087930589/"
+    },
+    {
+      "id": "yandex-100899579890",
+      "name": "Южная Мясоперерабатывающая Компания",
+      "type": "meat_plant",
+      "lat": 44.978747,
+      "lon": 38.961395,
+      "address": "Республика Адыгея (Адыгея), аул Тахтамукай, Складская улица",
+      "city": "Краснодар",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/yuzhnaya_myasopererabatyvayushchaya_kompaniya/100899579890/"
     },
     {
       "id": "yandex-1132648536",
@@ -4969,7 +4993,7 @@
       "lon": 37.311076,
       "address": "Краснодарский край, городской округ Анапа, Джигинский сельский округ",
       "city": "Краснодар",
-      "rubric": "Животноводческое хозяйство",
+      "rubric": "8",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinoferma/159528581100/"
     },
@@ -6267,6 +6291,18 @@
       "org_href": "https://yandex.ru/maps/org/kiosk_ptitsefabrika_molodyozhnaya/1786499540/"
     },
     {
+      "id": "yandex-108024874118",
+      "name": "Птицефабрика Несушка. НН",
+      "type": "poultry_farm",
+      "lat": 56.416553,
+      "lon": 43.650043,
+      "address": "Нижегородская область, Балахнинский муниципальный округ, рабочий посёлок Первое Мая",
+      "city": "Нижний Новгород",
+      "rubric": "Животноводческое хозяйство",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/nesushkann/108024874118/"
+    },
+    {
       "id": "yandex-75379243099",
       "name": "Птицефабрика Октябрьская",
       "type": "poultry_farm",
@@ -6432,6 +6468,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_molodyozhnaya/1792984913/"
+    },
+    {
+      "id": "yandex-174037288606",
+      "name": "Птичий Двор",
+      "type": "poultry_farm",
+      "lat": 51.542974,
+      "lon": 39.52059,
+      "address": "посёлок Дружелюбие, 77А",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ptichiy_dvor/174037288606/"
     },
     {
       "id": "yandex-1194612882",
