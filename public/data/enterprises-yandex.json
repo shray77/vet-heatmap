@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 603,
+  "total": 625,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -64,6 +64,18 @@
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/orlovsky_dvorik/1111942529/"
+    },
+    {
+      "id": "yandex-1688172907",
+      "name": "Отрада",
+      "type": "cattle_farm",
+      "lat": 52.604555,
+      "lon": 39.57961,
+      "address": "Липецк, Советская ул., 66/7",
+      "city": "Липецк",
+      "rubric": "Животноводческое хозяйство",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/otrada/1688172907/"
     },
     {
       "id": "yandex-185541885999",
@@ -723,6 +735,18 @@
       "org_href": "https://yandex.ru/maps/org/kompaniya_veles/1074084772/"
     },
     {
+      "id": "yandex-1015809441",
+      "name": "Велес",
+      "type": "feed_mill",
+      "lat": null,
+      "lon": null,
+      "address": "Воронеж, просп. Труда, 91, офис 308, этаж 3",
+      "city": "Воронеж",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/veles/1015809441/"
+    },
+    {
       "id": "yandex-131553131000",
       "name": "Весёлая ферма",
       "type": "feed_mill",
@@ -733,6 +757,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/vesyolaya_ferma/131553131000/"
+    },
+    {
+      "id": "yandex-76362752081",
+      "name": "Витэк-корма",
+      "type": "feed_mill",
+      "lat": 52.571881,
+      "lon": 39.606146,
+      "address": "Липецк, ул. Фадеева, 14",
+      "city": "Липецк",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/vitek_korma/76362752081/"
     },
     {
       "id": "yandex-206652915295",
@@ -768,6 +804,18 @@
       "city": "Санкт-Петербург",
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex"
+    },
+    {
+      "id": "yandex-20674441571",
+      "name": "Гловиас",
+      "type": "feed_mill",
+      "lat": 54.184677,
+      "lon": 37.613476,
+      "address": "Тула, ул. Жуковского, 58, офис 401, этаж 4",
+      "city": "Тула",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/glovias/20674441571/"
     },
     {
       "id": "yandex-1050101784",
@@ -863,6 +911,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/zerno_kombikorma/50680019087/"
+    },
+    {
+      "id": "yandex-209076757637",
+      "name": "Зерно и комбинированные корма",
+      "type": "feed_mill",
+      "lat": 54.15707,
+      "lon": 37.583985,
+      "address": "Тула, просп. Ленина, 110/4",
+      "city": "Тула",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/zerno_i_kombinirovannyye_korma/209076757637/"
     },
     {
       "id": "yandex-30920175079",
@@ -1871,6 +1931,18 @@
       "org_href": "https://yandex.ru/maps/org/kormodom/1748817385/"
     },
     {
+      "id": "yandex-58910857469",
+      "name": "Кормойл",
+      "type": "feed_mill",
+      "lat": 52.59077,
+      "lon": 39.495959,
+      "address": "Липецк, Московская ул., 38А, корп. 2",
+      "city": "Липецк",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kormoyl/58910857469/"
+    },
+    {
       "id": "yandex-13296649207",
       "name": "Кормушка",
       "type": "feed_mill",
@@ -2478,6 +2550,18 @@
       "org_href": "https://yandex.ru/maps/org/pyat_zvyozd/76385465172/"
     },
     {
+      "id": "yandex-14637332502",
+      "name": "Раменский комбинат хлебопродуктов",
+      "type": "feed_mill",
+      "lat": 54.184129,
+      "lon": 37.520635,
+      "address": "Тула, Одоевское ш., 93",
+      "city": "Тула",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ramenskiy_kombinat_khleboproduktov/14637332502/"
+    },
+    {
       "id": "yandex-13011946304",
       "name": "Регион Корма",
       "type": "feed_mill",
@@ -2730,6 +2814,42 @@
       "org_href": "https://yandex.ru/maps/org/treyder/1044798897/"
     },
     {
+      "id": "yandex-132463759327",
+      "name": "ТулРегионКорм",
+      "type": "feed_mill",
+      "lat": 54.13798,
+      "lon": 37.590345,
+      "address": "Тула, Скуратовская ул., 108В",
+      "city": "Тула",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tulregionkorm/132463759327/"
+    },
+    {
+      "id": "yandex-214787544706",
+      "name": "ТулРегионКорм",
+      "type": "feed_mill",
+      "lat": 54.164108,
+      "lon": 37.710656,
+      "address": "Тула, Новотульская ул., 8А",
+      "city": "Тула",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tulregionkorm/214787544706/"
+    },
+    {
+      "id": "yandex-1049854157",
+      "name": "Тулахлебопродукт",
+      "type": "feed_mill",
+      "lat": 54.195435,
+      "lon": 37.607664,
+      "address": "Тульская область, городской округ Тула, Советский территориальный округ, улица Ленина, 15",
+      "city": "Тула",
+      "rubric": "Мука и крупы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tulahleboprodukt/1049854157/"
+    },
+    {
       "id": "yandex-1085449143",
       "name": "Тульский комбинат хлебопродуктов",
       "type": "feed_mill",
@@ -2848,6 +2968,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/khleb_kubani/1089755477/"
+    },
+    {
+      "id": "yandex-173975062577",
+      "name": "Черкизово",
+      "type": "feed_mill",
+      "lat": 54.667838,
+      "lon": 55.945566,
+      "address": "Уфа, посёлок Мелькомбинат, Элеваторная ул., 1, корп. 1",
+      "city": "Уфа",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/cherkizovo/173975062577/"
     },
     {
       "id": "yandex-2480771920",
@@ -3318,6 +3450,18 @@
       "org_href": "https://yandex.ru/maps/org/zilantia/94759958621/"
     },
     {
+      "id": "yandex-1032999968",
+      "name": "Золушка Металлист",
+      "type": "meat_plant",
+      "lat": 53.195684,
+      "lon": 50.223199,
+      "address": "Самара, ул. Промышленности, 278",
+      "city": "Самара",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/zolushka_metallist/1032999968/"
+    },
+    {
       "id": "yandex-1338120787",
       "name": "Ингрикем",
       "type": "meat_plant",
@@ -3352,6 +3496,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/istraproduct/183034119994/"
+    },
+    {
+      "id": "yandex-23915794703",
+      "name": "ИстраПродукт",
+      "type": "meat_plant",
+      "lat": 53.187856,
+      "lon": 50.244022,
+      "address": "Самара, пр. Мальцева, 4",
+      "city": "Самара",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/istraproduct/23915794703/"
     },
     {
       "id": "yandex-1079510920",
@@ -3400,6 +3556,30 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/klassmyas/146187979655/"
+    },
+    {
+      "id": "yandex-1099587183",
+      "name": "Козелки",
+      "type": "meat_plant",
+      "lat": 53.331946,
+      "lon": 50.324377,
+      "address": "посёлок Козелки, 5",
+      "city": "Самара",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kozelki/1099587183/"
+    },
+    {
+      "id": "yandex-138676047071",
+      "name": "Комбинат Дубки",
+      "type": "meat_plant",
+      "lat": 52.643543,
+      "lon": 39.631281,
+      "address": "Липецк, ул. Римского-Корсакова, вл6Е",
+      "city": "Липецк",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombinat_dubki/138676047071/"
     },
     {
       "id": "yandex-1550739896",
@@ -3507,6 +3687,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/lopatinskii_bekon/173175018439/"
+    },
+    {
+      "id": "yandex-218022821655",
+      "name": "МПК Кузминки",
+      "type": "meat_plant",
+      "lat": 52.699581,
+      "lon": 39.44373,
+      "address": "село Кузьминские Отвержки, территория Кузминки, вл2",
+      "city": "Липецк",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/mpk_kuzminki/218022821655/"
     },
     {
       "id": "yandex-63549948005",
@@ -3685,6 +3877,18 @@
       "city": "Челябинск",
       "rubric": "Производство продуктов питания",
       "source": "yandex"
+    },
+    {
+      "id": "yandex-231218115908",
+      "name": "Мясной",
+      "type": "meat_plant",
+      "lat": 52.619325,
+      "lon": 39.542581,
+      "address": "Липецк, Универсальный пр., 2, стр. 11",
+      "city": "Липецк",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasnoy/231218115908/"
     },
     {
       "id": "yandex-90080257975",
@@ -4508,6 +4712,18 @@
       "org_href": "https://yandex.ru/maps/org/tsaritsynsky_myasopererabatyvayushchy_zavod/1074711783/"
     },
     {
+      "id": "yandex-1267688677",
+      "name": "Царство вкуса",
+      "type": "meat_plant",
+      "lat": 52.636188,
+      "lon": 39.563243,
+      "address": "Липецк, ул. Железнякова, 8А, стр. 1",
+      "city": "Липецк",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tsarstvo_vkusa/1267688677/"
+    },
+    {
       "id": "yandex-1053065162",
       "name": "ЧМПЗ Екатеринбургский филиал",
       "type": "meat_plant",
@@ -4670,7 +4886,7 @@
       "lat": 52.624808,
       "lon": 41.89658,
       "address": "село Верхнеспасское, Новая ул., 14",
-      "city": "Тамбов",
+      "city": "Тула",
       "rubric": "6",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/rasskazovsky_pig_breeding_complex/56126066828/"
@@ -4926,6 +5142,18 @@
       "org_href": "https://yandex.ru/maps/org/svinokompleks_op_bely_kolodets/183390151543/"
     },
     {
+      "id": "yandex-81836662468",
+      "name": "Свинокомплекс Отрада, ферма № 1",
+      "type": "pig_farm",
+      "lat": 52.316929,
+      "lon": 40.375063,
+      "address": "Липецкая область, Добринский район",
+      "city": "Липецк",
+      "rubric": "Аграрная инфраструктура",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/svinokompleks_otrada_ferma_1/81836662468/"
+    },
+    {
       "id": "yandex-98609177962",
       "name": "Свинокомплекс Пололжское",
       "type": "pig_farm",
@@ -5020,6 +5248,18 @@
       "rubric": "8",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinoferma/159528581100/"
+    },
+    {
+      "id": "yandex-56493678619",
+      "name": "Свиноферма Отрада, ферма № 2",
+      "type": "pig_farm",
+      "lat": 52.316929,
+      "lon": 40.375063,
+      "address": "Липецкая область, Добринский муниципальный округ, Пушкинский сельсовет",
+      "city": "Липецк",
+      "rubric": "Аграрная инфраструктура",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/svinoferma_otrada_ferma_2/56493678619/"
     },
     {
       "id": "yandex-31213775974",
@@ -5836,6 +6076,18 @@
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_severnaya/1625846862/"
     },
     {
+      "id": "yandex-1797913605",
+      "name": "Маяк",
+      "type": "poultry_farm",
+      "lat": 51.628463,
+      "lon": 39.1075,
+      "address": "Воронеж, Дорожная ул., 24Н",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/mayak/1797913605/"
+    },
+    {
       "id": "yandex-230037178794",
       "name": "Межениновская птицефабрика",
       "type": "poultry_farm",
@@ -6552,6 +6804,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptichiy_dvor_v_manushkino/54013222818/"
+    },
+    {
+      "id": "yandex-69912563802",
+      "name": "Птичий дворик",
+      "type": "poultry_farm",
+      "lat": 51.679096,
+      "lon": 39.282178,
+      "address": "Воронеж, ул. Остужева, 54А",
+      "city": "Воронеж",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ptichiy_dvorik/69912563802/"
     },
     {
       "id": "yandex-80683802731",
