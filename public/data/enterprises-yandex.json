@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sources": [
     "yandex"
   ],
-  "total": 600,
+  "total": 603,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -3354,6 +3354,18 @@
       "org_href": "https://yandex.ru/maps/org/istraproduct/183034119994/"
     },
     {
+      "id": "yandex-1079510920",
+      "name": "Ишимский",
+      "type": "meat_plant",
+      "lat": 57.158096,
+      "lon": 65.544335,
+      "address": "Тюмень, Водопроводная ул., 14/1",
+      "city": "Тюмень",
+      "rubric": "47",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ishimskiy/1079510920/"
+    },
+    {
       "id": "yandex-1769647901",
       "name": "Ишимский мясокомбинат",
       "type": "meat_plant",
@@ -4424,6 +4436,18 @@
       "source": "yandex"
     },
     {
+      "id": "yandex-94771067579",
+      "name": "Уральский Донер",
+      "type": "meat_plant",
+      "lat": 54.788248,
+      "lon": 56.05614,
+      "address": "Уфа, ул. Уфимское Шоссе, 39",
+      "city": "Уфа",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/uralskiy_doner/94771067579/"
+    },
+    {
       "id": "yandex-176326729180",
       "name": "Утиная ферма",
       "type": "meat_plant",
@@ -4815,7 +4839,7 @@
       "lon": 40.268568,
       "address": "Воронежская область, Павловский район, Петровское сельское поселение",
       "city": "Воронеж",
-      "rubric": "Животноводческое хозяйство",
+      "rubric": "1",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinokompleks_agroeko/133448175730/"
     },
@@ -4903,7 +4927,7 @@
     },
     {
       "id": "yandex-98609177962",
-      "name": "Свинокомплекс Поволжский",
+      "name": "Свинокомплекс Пололжское",
       "type": "pig_farm",
       "lat": 53.57376,
       "lon": 49.689286,
@@ -4911,7 +4935,7 @@
       "city": "Самара",
       "rubric": "Добавить фото или видео",
       "source": "yandex",
-      "org_href": "https://yandex.ru/maps/org/svinokompleks_povolzhskiy/98609177962/"
+      "org_href": "https://yandex.ru/maps/org/svinokompleks_pololzhskoye/98609177962/"
     },
     {
       "id": "yandex-222735113522",
@@ -5750,6 +5774,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kurskaya_ptitsefabrika/1748229254/"
+    },
+    {
+      "id": "yandex-1772261184",
+      "name": "Куры",
+      "type": "poultry_farm",
+      "lat": 53.257753,
+      "lon": 50.217271,
+      "address": "Самара, просп. Кирова, 326Г, павильон 70",
+      "city": "Самара",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kiosk_yaytso_kury_polufabrikaty/1772261184/"
     },
     {
       "id": "yandex-63118276890",
