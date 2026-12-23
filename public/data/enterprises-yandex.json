@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sources": [
     "yandex"
   ],
-  "total": 625,
+  "total": 645,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -231,6 +231,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/purina_kombikorma/4251626851/"
+    },
+    {
+      "id": "yandex-6748954973",
+      "name": "Royal Canın",
+      "type": "feed_mill",
+      "lat": null,
+      "lon": null,
+      "address": "Челябинск, Российская ул., 110, корп. 1, офис 408, этаж 4",
+      "city": "Челябинск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/royal_can_n/6748954973/"
     },
     {
       "id": "yandex-112175075721",
@@ -687,6 +699,18 @@
       "org_href": "https://yandex.ru/maps/org/bolshoy_fermer/197009229966/"
     },
     {
+      "id": "yandex-125710240031",
+      "name": "Ботаник 24",
+      "type": "feed_mill",
+      "lat": 56.065982,
+      "lon": 92.901764,
+      "address": "Красноярск, Северное ш., 31К",
+      "city": "Красноярск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/botanik_24/125710240031/"
+    },
+    {
       "id": "yandex-73730182019",
       "name": "Ваш Корм",
       "type": "feed_mill",
@@ -840,6 +864,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/dialog_agro_2/77749852219/"
+    },
+    {
+      "id": "yandex-112784384587",
+      "name": "Диалог-Агро-2",
+      "type": "feed_mill",
+      "lat": 56.072173,
+      "lon": 92.844118,
+      "address": "посёлок Солонцы, Центральная ул., 11Б",
+      "city": "Красноярск",
+      "rubric": "Производственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/dialog_agro_2/112784384587/"
     },
     {
       "id": "yandex-80917150081",
@@ -1307,6 +1343,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/kombikorm/95733044745/"
+    },
+    {
+      "id": "yandex-211550545393",
+      "name": "Комбикорм",
+      "type": "feed_mill",
+      "lat": 53.002226,
+      "lon": 36.144012,
+      "address": "Орёл, Московское ш., 128",
+      "city": "Орёл",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/211550545393/"
     },
     {
       "id": "yandex-217331397527",
@@ -2407,6 +2455,18 @@
       "org_href": "https://yandex.ru/maps/org/penzenskiy_kombinat_khleboproduktov/1097645981/"
     },
     {
+      "id": "yandex-1019694029",
+      "name": "Пермагропромхимия",
+      "type": "feed_mill",
+      "lat": 58.012167,
+      "lon": 56.243924,
+      "address": "Пермь, ул. Газеты Звезда, 20, офис 7",
+      "city": "Пермь",
+      "rubric": "Удобрения",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/permagropromkhimiya/1019694029/"
+    },
+    {
       "id": "yandex-171856030121",
       "name": "Прайм-М",
       "type": "feed_mill",
@@ -2572,6 +2632,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/regionkorma/13011946304/"
+    },
+    {
+      "id": "yandex-164598167400",
+      "name": "Региональная Кормовая база Орел-растениеводство",
+      "type": "feed_mill",
+      "lat": 52.918598,
+      "lon": 36.007684,
+      "address": "Орёл, Кромское ш., 8",
+      "city": "Орёл",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/regionalnaya_kormovaya_baza_orel_rasteniyevodstvo/164598167400/"
     },
     {
       "id": "yandex-35902554219",
@@ -3222,6 +3294,18 @@
       "org_href": "https://yandex.ru/maps/org/biryulevskiy_myasopererabatyvayushchiy_kombinat/1134012948/"
     },
     {
+      "id": "yandex-199773177447",
+      "name": "Благомин",
+      "type": "meat_plant",
+      "lat": 55.162263,
+      "lon": 61.387965,
+      "address": "Челябинск, Свердловский просп., 60",
+      "city": "Челябинск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/blagomin/199773177447/"
+    },
+    {
       "id": "yandex-1129263566",
       "name": "Бмпз",
       "type": "meat_plant",
@@ -3570,6 +3654,18 @@
       "org_href": "https://yandex.ru/maps/org/kozelki/1099587183/"
     },
     {
+      "id": "yandex-103361920384",
+      "name": "Колбасы и мясные деликатесы Новикова А. А.",
+      "type": "meat_plant",
+      "lat": 55.999612,
+      "lon": 92.915552,
+      "address": "Красноярск, просп. имени Газеты Красноярский Рабочий, 150, стр. 11, этаж цокольный",
+      "city": "Красноярск",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kolbasy_i_myasnyye_delikatesy_novikova_a_a_/103361920384/"
+    },
+    {
       "id": "yandex-138676047071",
       "name": "Комбинат Дубки",
       "type": "meat_plant",
@@ -3616,6 +3712,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/sibagro/127652751856/"
+    },
+    {
+      "id": "yandex-237681781433",
+      "name": "Куединский мясокомбинат",
+      "type": "meat_plant",
+      "lat": 57.956856,
+      "lon": 56.255925,
+      "address": "Пермь, ул. Героев Хасана, 80А",
+      "city": "Пермь",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kuyedinskiy_myasokombinat/237681781433/"
     },
     {
       "id": "yandex-141651210517",
@@ -3808,6 +3916,18 @@
       "org_href": "https://yandex.ru/maps/org/myasko/93969860600/"
     },
     {
+      "id": "yandex-119631957972",
+      "name": "Мяско",
+      "type": "meat_plant",
+      "lat": 55.984154,
+      "lon": 92.907486,
+      "address": "Красноярск, ул. 60 лет Октября, 124М, стр. 1, этаж 3",
+      "city": "Красноярск",
+      "rubric": "Офис организации",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasko/119631957972/"
+    },
+    {
       "id": "yandex-163434786818",
       "name": "Мясная Антрекот Лавка",
       "type": "meat_plant",
@@ -3830,6 +3950,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasnaya_kukhnya/1392650803/"
+    },
+    {
+      "id": "yandex-241103737271",
+      "name": "Мясная лавка",
+      "type": "meat_plant",
+      "lat": 56.037156,
+      "lon": 92.889681,
+      "address": "Красноярск, ул. Шахтёров, 35/1с2",
+      "city": "Красноярск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasnaya_lavka/241103737271/"
     },
     {
       "id": "yandex-79720345527",
@@ -4081,6 +4213,18 @@
       "rubric": "Производство продуктов питания",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasopererabatyvayushchiy_zavod/21078594345/"
+    },
+    {
+      "id": "yandex-118955131497",
+      "name": "Мясоперерабатывающий завод",
+      "type": "meat_plant",
+      "lat": 56.078101,
+      "lon": 93.011978,
+      "address": "Красноярск, ул. Пограничников, 57А",
+      "city": "Красноярск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasopererabatyvayushchiy_zavod/118955131497/"
     },
     {
       "id": "yandex-49464440938",
@@ -4567,6 +4711,18 @@
       "rubric": "Быстрое питание",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/tavriya_magazin_perekusochnaya/14721882371/"
+    },
+    {
+      "id": "yandex-60183431818",
+      "name": "Таврия магазин-перекусочная",
+      "type": "meat_plant",
+      "lat": 55.172902,
+      "lon": 61.453722,
+      "address": "Челябинск, ул. Комарова, 116",
+      "city": "Челябинск",
+      "rubric": "Быстрое питание",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tavriya_magazin_perekusochnaya/60183431818/"
     },
     {
       "id": "yandex-1460452033",
@@ -5730,6 +5886,30 @@
       "org_href": "https://yandex.ru/maps/org/derevenskaya_ptitsa/53261845654/"
     },
     {
+      "id": "yandex-192379805568",
+      "name": "Деревня Индюшкино",
+      "type": "poultry_farm",
+      "lat": 52.98031,
+      "lon": 36.068023,
+      "address": "Орёл, Октябрьская ул., 57",
+      "city": "Орёл",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/derevnya_indyushkino/192379805568/"
+    },
+    {
+      "id": "yandex-196666631674",
+      "name": "Деревня Индюшкино",
+      "type": "poultry_farm",
+      "lat": 52.94743,
+      "lon": 36.032163,
+      "address": "Орёл, Карачевское ш., 74",
+      "city": "Орёл",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/derevnya_indyushkino/196666631674/"
+    },
+    {
       "id": "yandex-1255088357",
       "name": "Дмитрий и Надежда",
       "type": "poultry_farm",
@@ -6289,6 +6469,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ontaris/1010384178/"
+    },
+    {
+      "id": "yandex-216023449965",
+      "name": "Оптово-розничный склад по продаже курицы, колбасы и полуфабрикатов",
+      "type": "poultry_farm",
+      "lat": 56.036281,
+      "lon": 92.890032,
+      "address": "Красноярск, ул. Шахтёров, 33",
+      "city": "Красноярск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/optovo_roznichny_sklad_po_prodazhe_kuritsy_kolbasy_i_polufabrikatov/216023449965/"
     },
     {
       "id": "yandex-39085623365",
@@ -7331,6 +7523,18 @@
       "org_href": "https://yandex.ru/maps/org/shsv/1195067586/"
     },
     {
+      "id": "yandex-131742090450",
+      "name": "Шушенская птицефабрика",
+      "type": "poultry_farm",
+      "lat": 55.994048,
+      "lon": 92.897945,
+      "address": "Красноярск, просп. имени Газеты Красноярский Рабочий, 165",
+      "city": "Красноярск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/shushenskaya_ptitsefabrika/131742090450/"
+    },
+    {
       "id": "yandex-31141198545",
       "name": "Экоптица",
       "type": "poultry_farm",
@@ -7439,6 +7643,18 @@
       "org_href": "https://yandex.ru/maps/org/yaytso_kurinoye_optom/9973128463/"
     },
     {
+      "id": "yandex-67551939242",
+      "name": "Яйцо",
+      "type": "poultry_farm",
+      "lat": 56.039656,
+      "lon": 92.888226,
+      "address": "Красноярск, ул. Шахтёров, 35/2с11",
+      "city": "Красноярск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/yaytso/67551939242/"
+    },
+    {
       "id": "yandex-153246520051",
       "name": "Яйцо благодатское",
       "type": "poultry_farm",
@@ -7449,6 +7665,30 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/yaytso_blagodatskoye/153246520051/"
+    },
+    {
+      "id": "yandex-1691717955",
+      "name": "Яйцо оптом Красноярск",
+      "type": "poultry_farm",
+      "lat": 56.080633,
+      "lon": 92.942206,
+      "address": "Красноярск, Северное ш., 9Г/1",
+      "city": "Красноярск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/magazin_produkty/1691717955/"
+    },
+    {
+      "id": "yandex-125934250778",
+      "name": "Яйцо птицефабрики Бархатовская",
+      "type": "poultry_farm",
+      "lat": 56.037312,
+      "lon": 92.888002,
+      "address": "Красноярск, ул. Шахтёров, 35/1с6",
+      "city": "Красноярск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/yaytso_ptitsefabriki_barkhatovskaya/125934250778/"
     },
     {
       "id": "yandex-1023213581",
