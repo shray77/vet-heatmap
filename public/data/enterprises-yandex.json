@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "sources": [
     "yandex"
   ],
-  "total": 645,
+  "total": 656,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -2267,6 +2267,18 @@
       "org_href": "https://yandex.ru/maps/org/moi_kombikorma/4690660872/"
     },
     {
+      "id": "yandex-1015262708",
+      "name": "Молсиб",
+      "type": "feed_mill",
+      "lat": 55.026659,
+      "lon": 82.904772,
+      "address": "Новосибирск, Депутатская ул., 1, подъезд 1",
+      "city": "Новосибирск",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/molsib/1015262708/"
+    },
+    {
       "id": "yandex-213783939474",
       "name": "Морозово Органик",
       "type": "feed_mill",
@@ -2346,6 +2358,18 @@
       "city": "Новосибирск",
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex"
+    },
+    {
+      "id": "yandex-84504223209",
+      "name": "Новомилк",
+      "type": "feed_mill",
+      "lat": 55.026659,
+      "lon": 82.904772,
+      "address": "Новосибирск, Депутатская ул., 1, подъезд 1",
+      "city": "Новосибирск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/novomilk/84504223209/"
     },
     {
       "id": "yandex-166822541612",
@@ -2632,6 +2656,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/regionkorma/13011946304/"
+    },
+    {
+      "id": "yandex-1772758477",
+      "name": "РегионКорма",
+      "type": "feed_mill",
+      "lat": null,
+      "lon": null,
+      "address": "Курск, ул. Карла Маркса, 62/21, офис 523, этаж 5",
+      "city": "Курск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/regionkorma/1772758477/"
     },
     {
       "id": "yandex-164598167400",
@@ -3630,6 +3666,18 @@
       "org_href": "https://yandex.ru/maps/org/td_kamenka_myaso/1084149573/"
     },
     {
+      "id": "yandex-1315492930",
+      "name": "Кировский мясокомбинат",
+      "type": "meat_plant",
+      "lat": 57.952759,
+      "lon": 56.262636,
+      "address": "Пермь, ул. Героев Хасана, 98, корп. 5",
+      "city": "Пермь",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kirovsky_myasokombinat_filial_v_g_permi/1315492930/"
+    },
+    {
       "id": "yandex-146187979655",
       "name": "КлассМяс",
       "type": "meat_plant",
@@ -3779,10 +3827,11 @@
       "type": "meat_plant",
       "lat": 55.065289,
       "lon": 82.924723,
-      "address": "Россия, Новосибирск, ул. Дуси Ковальчук, 1, корп. 6",
+      "address": "Новосибирск, ул. Дуси Ковальчук, 1, корп. 6",
       "city": "Новосибирск",
       "rubric": "Мясная продукция оптом",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kush/55666563687/"
     },
     {
       "id": "yandex-173175018439",
@@ -3986,6 +4035,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasnaya_produktsiya_optom/121166636801/"
+    },
+    {
+      "id": "yandex-244122396307",
+      "name": "Мясная продукция оптом Польщиков",
+      "type": "meat_plant",
+      "lat": 55.050793,
+      "lon": 82.88164,
+      "address": "Новосибирск, ул. Тимирязева, 2",
+      "city": "Новосибирск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/myasnaya_produktsiya_optom_polshchikov/244122396307/"
     },
     {
       "id": "yandex-1397285139",
@@ -4571,6 +4632,18 @@
       "org_href": "https://yandex.ru/maps/org/russkiy_mramor/145138828914/"
     },
     {
+      "id": "yandex-195751804730",
+      "name": "СТПК",
+      "type": "meat_plant",
+      "lat": 56.027268,
+      "lon": 92.79737,
+      "address": "Красноярск, ул. Семёна Давыдова, 37",
+      "city": "Красноярск",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/torgovaya_companiya_avrora/195751804730/"
+    },
+    {
       "id": "yandex-208609100105",
       "name": "Сагуны",
       "type": "meat_plant",
@@ -4664,6 +4737,18 @@
       "city": "Новосибирск",
       "rubric": "Мясная продукция оптом",
       "source": "yandex"
+    },
+    {
+      "id": "yandex-178409572480",
+      "name": "Сила",
+      "type": "meat_plant",
+      "lat": 55.048792,
+      "lon": 82.922181,
+      "address": "Новосибирск, ул. Писарева, 32",
+      "city": "Новосибирск",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/sila/178409572480/"
     },
     {
       "id": "yandex-1386552946",
@@ -6819,6 +6904,42 @@
       "org_href": "https://yandex.ru/maps/org/pticefabrika_oktjabr_skaja/104394930762/"
     },
     {
+      "id": "yandex-1112440399",
+      "name": "Птицефабрика Октябрьская",
+      "type": "poultry_farm",
+      "lat": 55.031759,
+      "lon": 82.931569,
+      "address": "Новосибирск, ул. Орджоникидзе, 30, этаж 1",
+      "city": "Новосибирск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/pticefabrika_oktjabr_skaja/1112440399/"
+    },
+    {
+      "id": "yandex-1258647643",
+      "name": "Птицефабрика Октябрьская",
+      "type": "poultry_farm",
+      "lat": 55.016025,
+      "lon": 82.955572,
+      "address": "Новосибирск, Гурьевская ул., 78, этаж 1",
+      "city": "Новосибирск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/pticefabrika_oktjabr_skaja/1258647643/"
+    },
+    {
+      "id": "yandex-121273011843",
+      "name": "Птицефабрика Октябрьская",
+      "type": "poultry_farm",
+      "lat": 54.996361,
+      "lon": 82.957206,
+      "address": "Новосибирск, 2-я Обская ул., 154",
+      "city": "Новосибирск",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/pticefabrika_oktjabr_skaja/121273011843/"
+    },
+    {
       "id": "yandex-1015711146",
       "name": "Птицефабрика Свердловская",
       "type": "poultry_farm",
@@ -6984,6 +7105,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptichiy_dvor/172971850093/"
+    },
+    {
+      "id": "yandex-54501105495",
+      "name": "Птичий двор",
+      "type": "poultry_farm",
+      "lat": 54.899592,
+      "lon": 56.153562,
+      "address": "посёлок Новые Черкассы, ул. Юрия Гагарина, 1/3",
+      "city": "Уфа",
+      "rubric": "Птицефабрика",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ptichiy_dvor/54501105495/"
     },
     {
       "id": "yandex-54013222818",
