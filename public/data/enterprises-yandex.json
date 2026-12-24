@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 656,
+  "total": 657,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -2716,6 +2716,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/roskorm_nn/69484238001/"
+    },
+    {
+      "id": "yandex-1157344219",
+      "name": "Росагрокорм",
+      "type": "feed_mill",
+      "lat": 55.011505,
+      "lon": 82.937103,
+      "address": "Новосибирск, Зыряновская ул., 53",
+      "city": "Новосибирск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/rosagrokorm/1157344219/"
     },
     {
       "id": "yandex-22637678389",
