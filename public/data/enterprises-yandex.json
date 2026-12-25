@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": [
     "yandex"
   ],
-  "total": 657,
+  "total": 662,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -807,6 +807,18 @@
       "org_href": "https://yandex.ru/maps/org/voronezhskiy_kombikormovy_zavod/206652915295/"
     },
     {
+      "id": "yandex-1284153275",
+      "name": "Восток Кормопроизводство",
+      "type": "feed_mill",
+      "lat": 55.760869,
+      "lon": 49.079689,
+      "address": "Казань, Портовая ул., 27А",
+      "city": "Казань",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/vostok_kormoproizvodstvo/1284153275/"
+    },
+    {
       "id": "yandex-1778544650",
       "name": "Всероссийский научно-исследовательский институт комбикормовой промышленности",
       "type": "feed_mill",
@@ -1043,6 +1055,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/zernyshko/63435659410/"
+    },
+    {
+      "id": "yandex-173075131385",
+      "name": "Зёрнышко",
+      "type": "feed_mill",
+      "lat": 50.606466,
+      "lon": 36.579326,
+      "address": "Белгород, просп. Богдана Хмельницкого, 111",
+      "city": "Белгород",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/zyornyshko/173075131385/"
     },
     {
       "id": "yandex-21011181756",
@@ -2255,6 +2279,18 @@
       "org_href": "https://yandex.ru/maps/org/mir_kormov/116092906354/"
     },
     {
+      "id": "yandex-242881890885",
+      "name": "Мираторг",
+      "type": "feed_mill",
+      "lat": 50.606466,
+      "lon": 36.579326,
+      "address": "Белгород, просп. Богдана Хмельницкого, 111",
+      "city": "Белгород",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/miratorg/242881890885/"
+    },
+    {
       "id": "yandex-4690660872",
       "name": "Мои комбикорма",
       "type": "feed_mill",
@@ -2661,8 +2697,8 @@
       "id": "yandex-1772758477",
       "name": "РегионКорма",
       "type": "feed_mill",
-      "lat": null,
-      "lon": null,
+      "lat": 51.757865,
+      "lon": 36.187248,
       "address": "Курск, ул. Карла Маркса, 62/21, офис 523, этаж 5",
       "city": "Курск",
       "rubric": "Комбикорма и кормовые добавки",
@@ -2884,6 +2920,18 @@
       "rubric": "Производство продуктов питания",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/soyuzpishcheprom/1036569983/"
+    },
+    {
+      "id": "yandex-1694292444",
+      "name": "ТД Содружество филиал в городе Белгород",
+      "type": "feed_mill",
+      "lat": 50.595288,
+      "lon": 36.597194,
+      "address": "Белгород, ул. Князя Трубецкого, 40",
+      "city": "Белгород",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/td_sodruzhestvo_filial_v_gorode_belgorod/1694292444/"
     },
     {
       "id": "yandex-78844957169",
@@ -5139,7 +5187,7 @@
       "lat": 52.624808,
       "lon": 41.89658,
       "address": "село Верхнеспасское, Новая ул., 14",
-      "city": "Тула",
+      "city": "Тамбов",
       "rubric": "6",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/rasskazovsky_pig_breeding_complex/56126066828/"
@@ -7858,6 +7906,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/laishevsky_filial_ptitsevodchesky_kompleks_ak_bars/150095910324/"
+    },
+    {
+      "id": "yandex-1797511026",
+      "name": "Ясные зори",
+      "type": "poultry_farm",
+      "lat": 50.638999,
+      "lon": 36.567999,
+      "address": "Белгород, просп. Богдана Хмельницкого, 149А",
+      "city": "Белгород",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/yasnye_zori/1797511026/"
     }
   ]
 }
