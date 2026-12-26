@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sources": [
     "yandex"
   ],
-  "total": 662,
+  "total": 664,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -627,6 +627,18 @@
       "org_href": "https://yandex.ru/maps/org/best/1733632210/"
     },
     {
+      "id": "yandex-1096177106",
+      "name": "Бизол",
+      "type": "feed_mill",
+      "lat": 45.072058,
+      "lon": 38.988042,
+      "address": "Краснодар, Ростовское ш., 14Б",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/bizol/1096177106/"
+    },
+    {
       "id": "yandex-174035078363",
       "name": "Био Парма тек",
       "type": "feed_mill",
@@ -1091,6 +1103,18 @@
       "rubric": "Сельскохозяйственная продукция",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/inkubiruyem_sami/169461439221/"
+    },
+    {
+      "id": "yandex-83313065636",
+      "name": "Исток",
+      "type": "feed_mill",
+      "lat": 45.057632,
+      "lon": 38.913797,
+      "address": "Краснодар, ул. Академика Лукьяненко, 26, офис 11, этаж цокольный",
+      "city": "Краснодар",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/istok/83313065636/"
     },
     {
       "id": "yandex-1123107706",
@@ -4080,7 +4104,7 @@
       "lon": 38.946019,
       "address": "Краснодар, Западный внутригородской округ, Кожевенная ул., 36",
       "city": "Краснодар",
-      "rubric": "Мясная продукция оптом",
+      "rubric": "23",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/myasnaya_produktsiya_optom/79720345527/"
     },
@@ -5187,7 +5211,7 @@
       "lat": 52.624808,
       "lon": 41.89658,
       "address": "село Верхнеспасское, Новая ул., 14",
-      "city": "Тамбов",
+      "city": "Тула",
       "rubric": "6",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/rasskazovsky_pig_breeding_complex/56126066828/"
