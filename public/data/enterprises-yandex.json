@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sources": [
     "yandex"
   ],
-  "total": 664,
+  "total": 675,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -1632,6 +1632,18 @@
       "org_href": "https://yandex.ru/maps/org/kombikorma_i_kormovyye_dobavki/1737029314/"
     },
     {
+      "id": "yandex-238690515552",
+      "name": "Комбикорма",
+      "type": "feed_mill",
+      "lat": 53.239743,
+      "lon": 45.248218,
+      "address": "Пензенская область, Бессоновский район, село Чемодановка",
+      "city": "Пенза",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorma/238690515552/"
+    },
+    {
       "id": "yandex-160939317132",
       "name": "Комбикорма и добавки для животных",
       "type": "feed_mill",
@@ -1773,6 +1785,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/melnichno_kombikormovy_kompleks_ip/186392093411/"
+    },
+    {
+      "id": "yandex-199444376126",
+      "name": "Комбикормовый завод Лиман",
+      "type": "feed_mill",
+      "lat": 47.222764,
+      "lon": 39.61623,
+      "address": "Ростов-на-Дону, ул. Пескова, 19",
+      "city": "Ростов-на-Дону",
+      "rubric": "Пищевое сырьё",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/liman/199444376126/"
     },
     {
       "id": "yandex-4141916127",
@@ -3594,6 +3618,18 @@
       "org_href": "https://yandex.ru/maps/org/dobrynin/1173529193/"
     },
     {
+      "id": "yandex-1045467579",
+      "name": "Донмясопродукт",
+      "type": "meat_plant",
+      "lat": 47.204695,
+      "lon": 39.709183,
+      "address": "Ростов-на-Дону, микрорайон Заречная, Шоссейная ул., 2Н",
+      "city": "Ростов-на-Дону",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/grand/1045467579/"
+    },
+    {
       "id": "yandex-46291918301",
       "name": "Дубки",
       "type": "meat_plant",
@@ -3786,6 +3822,18 @@
       "org_href": "https://yandex.ru/maps/org/kozelki/1099587183/"
     },
     {
+      "id": "yandex-145379306863",
+      "name": "Колбасный завод Тавр",
+      "type": "meat_plant",
+      "lat": 47.233821,
+      "lon": 39.700091,
+      "address": "Ростов-на-Дону, ул. Текучёва, 131",
+      "city": "Ростов-на-Дону",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kolbasny_zavod_tavr/145379306863/"
+    },
+    {
       "id": "yandex-103361920384",
       "name": "Колбасы и мясные деликатесы Новикова А. А.",
       "type": "meat_plant",
@@ -3918,6 +3966,18 @@
       "org_href": "https://yandex.ru/maps/org/kush/55666563687/"
     },
     {
+      "id": "yandex-127411182883",
+      "name": "Кущевский мясокомбинат",
+      "type": "meat_plant",
+      "lat": 47.245604,
+      "lon": 39.695393,
+      "address": "Ростов-на-Дону, ул. Нансена, 95",
+      "city": "Ростов-на-Дону",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kushchevskiy_myasokombinat/127411182883/"
+    },
+    {
       "id": "yandex-173175018439",
       "name": "Лопатинский Бекон",
       "type": "meat_plant",
@@ -3964,6 +4024,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/master_menyu/1226487149/"
+    },
+    {
+      "id": "yandex-1132758949",
+      "name": "Мир продуктов",
+      "type": "meat_plant",
+      "lat": 56.297373,
+      "lon": 43.931606,
+      "address": "Нижний Новгород, Комсомольское ш., 3, корп. 22",
+      "city": "Нижний Новгород",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/mir_produktov/1132758949/"
     },
     {
       "id": "yandex-99638751999",
@@ -4214,6 +4286,18 @@
       "rubric": "Мясная продукция оптом",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/meat_wearhouse/212392857269/"
+    },
+    {
+      "id": "yandex-188465535882",
+      "name": "Мясо Дона",
+      "type": "meat_plant",
+      "lat": 47.239523,
+      "lon": 39.640067,
+      "address": "Ростов-на-Дону, Ленточная ул., 5А",
+      "city": "Ростов-на-Дону",
+      "rubric": "Мясная продукция оптом",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/don_meat/188465535882/"
     },
     {
       "id": "yandex-245654606586",
@@ -5247,7 +5331,7 @@
       "lat": 55.342273,
       "lon": 35.720133,
       "address": "Московская область, Можайский городской округ, сельское поселение Юрловское",
-      "city": "Тула",
+      "city": "Москва",
       "rubric": "Животноводческое хозяйство",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/svinovodcheskiy_kompleks/187535263300/"
@@ -6091,6 +6175,18 @@
       "org_href": "https://yandex.ru/maps/org/kury_molodki_nesushki/1255088357/"
     },
     {
+      "id": "yandex-1083794353",
+      "name": "Добрые яйца",
+      "type": "poultry_farm",
+      "lat": 56.298028,
+      "lon": 43.928291,
+      "address": "Нижний Новгород, Комсомольское ш., 3, корп. 13",
+      "city": "Нижний Новгород",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/dobryye_yaytsa_nn/1083794353/"
+    },
+    {
       "id": "yandex-202342159942",
       "name": "Енисейский бройлер",
       "type": "poultry_farm",
@@ -6256,6 +6352,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/irtyshskoye/71957703711/"
+    },
+    {
+      "id": "yandex-124778679148",
+      "name": "ИстраПродукт",
+      "type": "poultry_farm",
+      "lat": 47.22709,
+      "lon": 39.695529,
+      "address": "Ростов-на-Дону, Доломановский пер., 70Д",
+      "city": "Ростов-на-Дону",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/istraprodukt/124778679148/"
     },
     {
       "id": "yandex-1765535512",
@@ -6530,6 +6638,18 @@
       "city": "Санкт-Петербург",
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex"
+    },
+    {
+      "id": "yandex-1326852555",
+      "name": "Нижегородптица НН",
+      "type": "poultry_farm",
+      "lat": 56.349605,
+      "lon": 43.906309,
+      "address": "Нижний Новгород, ул. Левинка, 52",
+      "city": "Нижний Новгород",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/nizhegorodptitsa_nn/1326852555/"
     },
     {
       "id": "yandex-1125608472",
@@ -7260,6 +7380,18 @@
       "rubric": "Птицефабрика",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ravis/213449527436/"
+    },
+    {
+      "id": "yandex-1046214419",
+      "name": "РусАгроГрупп",
+      "type": "poultry_farm",
+      "lat": 56.304646,
+      "lon": 43.995822,
+      "address": "Нижний Новгород, 1-я Оранжерейная ул., 28А, офис 44",
+      "city": "Нижний Новгород",
+      "rubric": "Производство продуктов питания",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/rusagrogrupp/1046214419/"
     },
     {
       "id": "yandex-229404775679",
