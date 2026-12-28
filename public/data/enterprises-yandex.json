@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "sources": [
     "yandex"
   ],
-  "total": 675,
+  "total": 686,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -926,6 +926,18 @@
       "org_href": "https://yandex.ru/maps/org/dostavka_kormov_tsypa/91183685016/"
     },
     {
+      "id": "yandex-157712257925",
+      "name": "Животинка",
+      "type": "feed_mill",
+      "lat": 53.195587,
+      "lon": 50.262626,
+      "address": "Самара, Гаражный пр., 3Б, корп. 2",
+      "city": "Самара",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/jivotinka/157712257925/"
+    },
+    {
       "id": "yandex-205585116864",
       "name": "Запрудские комбикорма",
       "type": "feed_mill",
@@ -1405,6 +1417,18 @@
       "org_href": "https://yandex.ru/maps/org/kombikorm/211550545393/"
     },
     {
+      "id": "yandex-155276460519",
+      "name": "Комбикорм",
+      "type": "feed_mill",
+      "lat": 53.266334,
+      "lon": 50.403021,
+      "address": "Самарская область, Волжский район, городское поселение Смышляевка, территория Промзона",
+      "city": "Самара",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorm/155276460519/"
+    },
+    {
       "id": "yandex-217331397527",
       "name": "Комбикорм 72",
       "type": "feed_mill",
@@ -1644,6 +1668,42 @@
       "org_href": "https://yandex.ru/maps/org/kombikorma/238690515552/"
     },
     {
+      "id": "yandex-125453212256",
+      "name": "Комбикорма",
+      "type": "feed_mill",
+      "lat": 54.654782,
+      "lon": 39.911285,
+      "address": "Рязанский район, Дубровическое сельское поселение, автодорога Рязань - Спасск, 12-й километр, с7",
+      "city": "Рязань",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombicorma/125453212256/"
+    },
+    {
+      "id": "yandex-58978137473",
+      "name": "Комбикорма",
+      "type": "feed_mill",
+      "lat": 55.189912,
+      "lon": 61.3191,
+      "address": "Челябинск, просп. Победы, 348",
+      "city": "Челябинск",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorma/58978137473/"
+    },
+    {
+      "id": "yandex-104137438267",
+      "name": "Комбикорма",
+      "type": "feed_mill",
+      "lat": 53.488789,
+      "lon": 50.018644,
+      "address": "село Курумоч, Вишнёвая ул., 1",
+      "city": "Самара",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kombikorma/104137438267/"
+    },
+    {
       "id": "yandex-160939317132",
       "name": "Комбикорма и добавки для животных",
       "type": "feed_mill",
@@ -1871,6 +1931,18 @@
       "org_href": "https://yandex.ru/maps/org/kompilyator/130229670555/"
     },
     {
+      "id": "yandex-154559827045",
+      "name": "Корм63",
+      "type": "feed_mill",
+      "lat": 53.394316,
+      "lon": 50.326946,
+      "address": "п. г. т. Новосемейкино, ул. 2-й Подъём, 3, вход в \" АГРОМАРКЕТ\"",
+      "city": "Самара",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/korm63/154559827045/"
+    },
+    {
       "id": "yandex-73740888376",
       "name": "Корма",
       "type": "feed_mill",
@@ -2087,6 +2159,18 @@
       "org_href": "https://yandex.ru/maps/org/kormushka/164458464889/"
     },
     {
+      "id": "yandex-43996243648",
+      "name": "Кормушка",
+      "type": "feed_mill",
+      "lat": 53.133765,
+      "lon": 50.133233,
+      "address": "городской округ Самара, Куйбышевский район",
+      "city": "Самара",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/kormushka/43996243648/"
+    },
+    {
       "id": "yandex-78789796510",
       "name": "Космопет",
       "type": "feed_mill",
@@ -2097,6 +2181,18 @@
       "rubric": "Комбикорма и кормовые добавки",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/cosmopet/78789796510/"
+    },
+    {
+      "id": "yandex-163632117196",
+      "name": "Кроликовод",
+      "type": "feed_mill",
+      "lat": 53.243271,
+      "lon": 50.339549,
+      "address": "Самара, Аэропортовское ш., 68В",
+      "city": "Самара",
+      "rubric": "Сельскохозяйственное предприятие",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/krolikovod/163632117196/"
     },
     {
       "id": "yandex-1133602542",
@@ -2575,6 +2671,18 @@
       "org_href": "https://yandex.ru/maps/org/permagropromkhimiya/1019694029/"
     },
     {
+      "id": "yandex-183414588699",
+      "name": "Поволжские Корма",
+      "type": "feed_mill",
+      "lat": 53.178234,
+      "lon": 50.077385,
+      "address": "Самара, ул. Алексея Толстого, 6, кабинеты №№ 8,11,12, этаж 1",
+      "city": "Самара",
+      "rubric": "Сельскохозяйственная продукция",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/povolzhskiye_korma/183414588699/"
+    },
+    {
       "id": "yandex-171856030121",
       "name": "Прайм-М",
       "type": "feed_mill",
@@ -2730,6 +2838,18 @@
       "org_href": "https://yandex.ru/maps/org/ramenskiy_kombinat_khleboproduktov/14637332502/"
     },
     {
+      "id": "yandex-176156647569",
+      "name": "Раменский комбинат хлебопродуктов",
+      "type": "feed_mill",
+      "lat": 54.577795,
+      "lon": 39.813639,
+      "address": "Рязань, Новосёлковская ул., 3Б",
+      "city": "Рязань",
+      "rubric": "Комбикорма и кормовые добавки",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/ramenskiy_kombinat_khleboproduktov/176156647569/"
+    },
+    {
       "id": "yandex-13011946304",
       "name": "Регион Корма",
       "type": "feed_mill",
@@ -2869,7 +2989,7 @@
       "lon": 50.081041,
       "address": "городской округ Самара, Самарский район, Хлебная площадь, 6",
       "city": "Самара",
-      "rubric": "25",
+      "rubric": "Сельскохозяйственное предприятие",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/samarsky_kombikormovy_zavod/1036965379/"
     },
@@ -6017,6 +6137,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/vasilyevskiy_broyler/187863905545/"
+    },
+    {
+      "id": "yandex-225122930355",
+      "name": "Вершина-2025",
+      "type": "poultry_farm",
+      "lat": 45.113717,
+      "lon": 38.996495,
+      "address": "Краснодар, Ростовское ш., 34/12, помещение 1",
+      "city": "Краснодар",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/vershina_2025/225122930355/"
     },
     {
       "id": "yandex-215879590898",
