@@ -4166,7 +4166,8 @@
       "address": "Санкт-Петербург, просп. Обуховской Обороны, 271",
       "city": "Санкт-Петербург",
       "rubric": "Мясная продукция оптом",
-      "source": "yandex"
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/meat_king/99638751999/"
     },
     {
       "id": "yandex-96536544185",
