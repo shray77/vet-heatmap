@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 686,
+  "total": 687,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -7883,6 +7883,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/tyumenskiy_broyler/149831129869/"
+    },
+    {
+      "id": "yandex-126492661421",
+      "name": "Тюменский бройлер",
+      "type": "poultry_farm",
+      "lat": 57.10702,
+      "lon": 65.559319,
+      "address": "Тюмень, ул. Федюнинского, 55, этаж 1",
+      "city": "Тюмень",
+      "rubric": "Яйцо и мясо птицы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/tyumenskiy_broyler/126492661421/"
     },
     {
       "id": "yandex-5051473093",
