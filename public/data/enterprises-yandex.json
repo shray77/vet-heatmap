@@ -3,7 +3,7 @@
   "sources": [
     "yandex"
   ],
-  "total": 688,
+  "total": 689,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -7847,6 +7847,18 @@
       "rubric": "Яйцо и мясо птицы",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/ptitsefabrika_tulskaya/1182766364/"
+    },
+    {
+      "id": "yandex-8397937747",
+      "name": "Туриба Торг",
+      "type": "poultry_farm",
+      "lat": 59.77698,
+      "lon": 30.147667,
+      "address": "Санкт-Петербург, территория Горелово, Заречная ул., 2",
+      "city": "Санкт-Петербург",
+      "rubric": "Мука и крупы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/turiba_torg/8397937747/"
     },
     {
       "id": "yandex-204693023179",
