@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sources": [
     "yandex"
   ],
-  "total": 687,
+  "total": 688,
   "enterprises": [
     {
       "id": "yandex-1196965978",
@@ -4955,6 +4955,18 @@
       "rubric": "Производство продуктов питания",
       "source": "yandex",
       "org_href": "https://yandex.ru/maps/org/santana_wholesale_manufacturing_company/1670636258/"
+    },
+    {
+      "id": "yandex-1937659776",
+      "name": "Сварсистемы",
+      "type": "meat_plant",
+      "lat": 55.744318,
+      "lon": 37.738881,
+      "address": "Россия, Москва, 1-я Фрезерная ул., 2/1к2",
+      "city": "Москва",
+      "rubric": "Сварочное оборудование и материалы",
+      "source": "yandex",
+      "org_href": "https://yandex.ru/maps/org/svarsistemy/1937659776/"
     },
     {
       "id": "yandex-234944826021",
